@@ -3,3 +3,16 @@
 * part i: https://www.youtube.com/watch?v=WHbs5R9a3IU&feature=youtu.be
 * part ii: https://www.youtube.com/watch?v=zl7ZdUPbh2I&feature=youtu.be
 * part iii: https://www.youtube.com/watch?v=Z-uwv4L2N0s&feature=youtu.be
+
+### Intro to Git and GitHub
+
+* part i: https://www.youtube.com/watch?v=jaS_5R8XMc4
+* part ii: https://www.youtube.com/watch?v=uyQzLlCJalA
+
+### Intro to HTML
+
+### Intro to CSS
+
+* https://www.youtube.com/watch?v=9zLw-OtM52c
+
+
