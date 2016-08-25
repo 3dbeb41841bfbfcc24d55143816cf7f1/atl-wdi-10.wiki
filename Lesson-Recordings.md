@@ -17,4 +17,7 @@
 
 * https://www.youtube.com/watch?v=9zLw-OtM52c
 
+### Intro to JS
+* part i: https://www.youtube.com/watch?v=98ll_pE4ZW4&feature=youtu.be
+
 
