@@ -20,4 +20,7 @@
 ### Intro to JS
 * part i: https://www.youtube.com/watch?v=98ll_pE4ZW4&feature=youtu.be
 
+### Arrays
+* https://www.youtube.com/watch?v=VwrAx01dT5A&feature=youtu.be
+
 
