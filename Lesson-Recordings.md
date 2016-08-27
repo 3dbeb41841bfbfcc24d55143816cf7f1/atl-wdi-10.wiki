@@ -28,4 +28,12 @@
 ### Booleans and Conditionals
 * https://www.youtube.com/watch?v=-zYUZSUAFKU&feature=youtu.be
 
+### Loops
+* part i: https://www.youtube.com/watch?v=Ix3cgQgdoJ4&feature=youtu.be
+* part ii adventure loop: https://www.youtube.com/watch?v=N7WXV4Dx9nY&feature=youtu.be
+
+### Functions
+* part i: https://www.youtube.com/watch?v=GtL3_GHlBYM&feature=youtu.be
+* part ii return: https://www.youtube.com/watch?v=ccABWbpeLfs&feature=youtu.be
+
 
