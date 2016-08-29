@@ -36,4 +36,8 @@
 * part i: https://www.youtube.com/watch?v=GtL3_GHlBYM&feature=youtu.be
 * part ii return: https://www.youtube.com/watch?v=ccABWbpeLfs&feature=youtu.be
 
+### Week 1 Review Session
+
+* https://youtu.be/wKhaYIN-Q5o
+
 
