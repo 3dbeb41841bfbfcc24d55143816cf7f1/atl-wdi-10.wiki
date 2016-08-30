@@ -43,3 +43,5 @@
 ### Objects
 * https://www.youtube.com/watch?v=3phQPGWOxLk
 
+### Scope
+* https://www.youtube.com/watch?v=E-MUFGhuiyY
