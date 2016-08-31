@@ -47,7 +47,7 @@
 * https://www.youtube.com/watch?v=E-MUFGhuiyY
 
 ### CSS Box Model and Positioning
-* part i:
+* part i: https://youtu.be/D_zqLh0sgBk
 * part ii: https://youtu.be/0mmWtDqY0WU
 
 ### CSS Floats
