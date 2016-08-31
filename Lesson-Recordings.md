@@ -52,3 +52,10 @@
 
 ### CSS Floats
 * https://youtu.be/kRDgLIU7lGA
+
+### Intro to Dev Tools and DOM
+* https://youtu.be/E0mgYtoIe7A
+
+### Intro to DOM Commands
+* part i: https://youtu.be/TD8Gs2H7lZg
+* part ii: https://youtu.be/a27cE4-hi1Y
