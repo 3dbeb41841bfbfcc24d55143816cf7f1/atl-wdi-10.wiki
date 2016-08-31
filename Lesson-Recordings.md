@@ -45,3 +45,10 @@
 
 ### Scope
 * https://www.youtube.com/watch?v=E-MUFGhuiyY
+
+### CSS Box Model and Positioning
+* part i:
+* part ii: https://youtu.be/0mmWtDqY0WU
+
+### CSS Floats
+* https://youtu.be/kRDgLIU7lGA
