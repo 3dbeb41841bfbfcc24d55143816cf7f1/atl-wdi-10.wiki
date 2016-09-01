@@ -1,3 +1,5 @@
+##Intro to Outcomes: [Deck](https://drive.google.com/file/d/0B0cuNYi34jyuV3BmZEYzbmFIdjA/view)  
+
 ##Week 1 Session: [Tech Panel](https://www.youtube.com/watch?v=NSjhNXg0d6s&feature=youtu.be)
 
 ##Week 2 Session: [GA Alumni](https://www.youtube.com/watch?v=EHorRQtwgpE&feature=youtu.be) 
