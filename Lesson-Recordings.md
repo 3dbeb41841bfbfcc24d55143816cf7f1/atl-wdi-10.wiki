@@ -62,3 +62,10 @@
 
 ### DOM Commands Part 2
 * https://youtu.be/HY6PxiS6qXE
+
+### Click Events
+* part i: https://www.youtube.com/watch?v=BY1dAsLM_V4&feature=youtu.be
+* part ii: https://www.youtube.com/watch?v=EWLobnj3__I&feature=youtu.be
+
+### Click Events and Loops
+* https://www.youtube.com/watch?v=YeOKEOnEBco&feature=youtu.be
