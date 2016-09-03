@@ -69,3 +69,6 @@
 
 ### Click Events and Loops
 * https://www.youtube.com/watch?v=YeOKEOnEBco&feature=youtu.be
+
+### HigherOrder Functions, Async and Callbacks
+* https://youtu.be/32FxGS_MqCg
