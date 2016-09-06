@@ -79,6 +79,5 @@
 ### w02d05 - End of Week Review
 * https://youtu.be/5CcJKwCO0DQ
 
-### HTML Forms and jQuery
-* part i - https://youtu.be/E2cYVWBLoHA
-* part ii - https://youtu.be/VUs8yAU5t7k
+### jQuery basics
+* https://youtu.be/jtUGsEsIy0A
