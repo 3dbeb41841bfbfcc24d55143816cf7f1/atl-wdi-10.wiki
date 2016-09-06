@@ -72,3 +72,6 @@
 
 ### HigherOrder Functions, Async and Callbacks
 * https://youtu.be/32FxGS_MqCg
+
+### CSS Reviews
+* https://www.youtube.com/watch?v=RHr_1Opgnrw
