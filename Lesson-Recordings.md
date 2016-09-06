@@ -80,4 +80,5 @@
 * https://youtu.be/5CcJKwCO0DQ
 
 ### HTML Forms and jQuery
-* https://youtu.be/VUs8yAU5t7k
+* part i - https://youtu.be/E2cYVWBLoHA
+* part ii - https://youtu.be/VUs8yAU5t7k
