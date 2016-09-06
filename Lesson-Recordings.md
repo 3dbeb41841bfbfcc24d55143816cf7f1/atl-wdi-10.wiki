@@ -75,3 +75,6 @@
 
 ### CSS Reviews
 * https://www.youtube.com/watch?v=RHr_1Opgnrw
+
+### w02d05 - End of Week Review
+* https://youtu.be/5CcJKwCO0DQ
