@@ -78,3 +78,6 @@
 
 ### w02d05 - End of Week Review
 * https://youtu.be/5CcJKwCO0DQ
+
+### HTML Forms and jQuery
+* https://youtu.be/VUs8yAU5t7k
