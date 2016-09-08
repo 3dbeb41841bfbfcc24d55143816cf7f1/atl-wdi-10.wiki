@@ -98,4 +98,4 @@
 * https://youtu.be/yLy988hdT6Q
 
 ### CSS Pseudo Selectors
-*
+* https://youtu.be/qpoYja_l4-g
