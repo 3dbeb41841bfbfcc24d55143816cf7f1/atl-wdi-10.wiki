@@ -93,3 +93,9 @@
 
 ### CSS Fonts, Responsive Design and Sprites
 * https://youtu.be/4xGjswKGv1U
+
+### CSS Advanced Selectors
+* https://youtu.be/yLy988hdT6Q
+
+### CSS Pseudo Selectors
+*
