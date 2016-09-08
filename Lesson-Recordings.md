@@ -81,3 +81,6 @@
 
 ### jQuery basics
 * https://youtu.be/jtUGsEsIy0A
+
+### OOP
+* object methods part i: https://youtu.be/u7nxm__8IBA
