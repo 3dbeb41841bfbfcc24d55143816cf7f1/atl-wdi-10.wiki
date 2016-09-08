@@ -86,3 +86,7 @@
 * object methods part i: https://youtu.be/u7nxm__8IBA
 * object methods part ii: https://youtu.be/otZ4hQdrYsM
 * constructor functions: https://youtu.be/OJJdlg1WCek
+
+### W03 Homework Review Sessions
+* 'Stopwatch' homework: https://youtu.be/vtt2aHMLXYI
+* 'Blog' homework: https://youtu.be/uRBpVS7X70s
