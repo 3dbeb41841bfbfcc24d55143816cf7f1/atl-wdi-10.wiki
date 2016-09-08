@@ -90,3 +90,6 @@
 ### W03 Homework Review Sessions
 * 'Stopwatch' homework: https://youtu.be/vtt2aHMLXYI
 * 'Blog' homework: https://youtu.be/uRBpVS7X70s
+
+### CSS Fonts, Responsive Design and Sprites
+* https://youtu.be/4xGjswKGv1U
