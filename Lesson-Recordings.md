@@ -99,3 +99,6 @@
 
 ### CSS Pseudo Selectors
 * https://youtu.be/qpoYja_l4-g
+
+### CSS Animations
+* https://youtu.be/WOj4LbXYAK0
