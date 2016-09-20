@@ -10,7 +10,7 @@ _Many of the following are available via pdf_
 
 #### Javascript
 - Learning JavaScript Design Pattern (https://github.com/addyosmani/essential-js-design-patterns): By Addy Osmani
-- Javascript the Good Parts: By Douglas Crawford
+- Javascript the Good Parts: By Douglas Crockford
 - Secrets of the Javascript Ninja: By John Resig and Bear Bibeault
 - Eloquent Javascript: By Marijn Haverbeke
 
