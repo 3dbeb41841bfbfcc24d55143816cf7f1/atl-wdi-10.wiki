@@ -1,3 +1,7 @@
+**Class resources**
+* [[Outcomes]]
+* [[Class Recordings]]
+
 **References**
 * [[Docs]]
 * [[Informal Docs]]
