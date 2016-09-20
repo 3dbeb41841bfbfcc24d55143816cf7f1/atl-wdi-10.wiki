@@ -12,5 +12,5 @@
 **Extra Online Material**
 * [[API Aggregators]]
 * [[Interactive Learning]]
-* [[Written Tutorials]]
+* [[Written Tutorials & Blog Posts]]
 * [[Podcasts Screencasts]]
