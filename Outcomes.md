@@ -5,3 +5,5 @@
 ##Week 2 Session: [GA Alumni](https://www.youtube.com/watch?v=EHorRQtwgpE&feature=youtu.be) 
 
 ##Week 3 Session: [Defining Your Brand](https://www.youtube.com/watch?v=iqTjzVdMzJ4&feature=youtu.be)
+
+##Week 4 Session: [Resume + The Power of Social Media](https://www.youtube.com/watch?v=FqYl9mqT4Wo&feature=youtu.be)
