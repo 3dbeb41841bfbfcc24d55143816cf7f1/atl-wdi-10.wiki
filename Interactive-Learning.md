@@ -1,4 +1,5 @@
 #### Design/Front-end
+- Letter shaping game (http://shape.method.ac/)
 - Kerntype: a kerning game (http://type.method.ac)
 - Flexbox Froggy: a game for learning CSS flexbox (http://flexboxfroggy.com)
 - CSS Diner: CSS selector game (http://flukeout.github.io)
