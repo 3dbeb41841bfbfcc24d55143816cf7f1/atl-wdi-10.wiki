@@ -9,7 +9,7 @@ _Many of the following are available via pdf_
 - **Express in Action** by Evan M. Hahn
 
 #### Javascript
-- **Learning JavaScript Design Patterns** (https://github.com/addyosmani/essential-js-design-patterns): By Addy Osmani
+- **Learning JavaScript Design Patterns** (https://github.com/addyosmani/essential-js-design-patterns) by Addy Osmani
 - **Javascript the Good Parts** by Douglas Crockford
 - **Secrets of the Javascript Ninja** by John Resig and Bear Bibeault
 - **Eloquent Javascript** (http://eloquentjavascript.net/) by Marijn Haverbeke
