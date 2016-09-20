@@ -1,3 +1,5 @@
+# Unit 1
+
 ### Terminal
 
 * part i: https://www.youtube.com/watch?v=WHbs5R9a3IU&feature=youtu.be
@@ -105,3 +107,8 @@
 
 ### CSS Flexbox
 * https://youtu.be/juD0jdMx-FE
+
+# Unit 2
+
+### Intro to the Internet and Node - W05d01
+* https://www.youtu.be/MP8GofoZF-A
