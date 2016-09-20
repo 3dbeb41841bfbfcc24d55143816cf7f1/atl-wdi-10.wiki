@@ -27,5 +27,10 @@
 - VIM Adventures (http://vim-adventures.com)
 - VimGolf (www.vimgolf.com
 
+#### Regular Expressions
+- "RexEgg" RegEx Tutorial (http://www.rexegg.com/)
+- RegExr (http://regexr.com/)
+- RegexGolf (http://regex.alf.nu/)
+
 #### Typing
 - Typing Practice for Programmers (http://typing.io)
