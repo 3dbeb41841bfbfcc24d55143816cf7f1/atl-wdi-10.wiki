@@ -23,5 +23,5 @@ _Many of the following are available via pdf_
 
 #### Rails
 - **Clean Ruby** by Jim Gay
-- Rails 4 Test Prescriptions: Build a Healthy Codebase: By Noel Rappin
-- The Rails Way: By Obie Fernandez, Kevin Faustino
+- **Rails 4 Test Prescriptions: Build a Healthy Codebase** by Noel Rappin
+- **The Rails Way** by Obie Fernandez, Kevin Faustino
