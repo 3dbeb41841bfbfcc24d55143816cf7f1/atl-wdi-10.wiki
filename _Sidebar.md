@@ -1,4 +1,4 @@
-**Class resources**
+**Class Resources**
 * [[Outcomes]]
 * [[Lesson Recordings]]
 
