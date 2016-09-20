@@ -1,6 +1,6 @@
 **Class resources**
 * [[Outcomes]]
-* [[Class Recordings]]
+* [[Lesson Recordings]]
 
 **References**
 * [[Docs]]
