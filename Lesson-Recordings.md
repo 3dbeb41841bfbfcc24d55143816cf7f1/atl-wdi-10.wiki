@@ -112,3 +112,9 @@
 
 ### Intro to the Internet and Node - W05d01
 * https://youtu.be/MP8GofoZF-A
+
+### Intro to Express and Views
+* part 1 - https://youtu.be/xp3AhlJ_VwI
+* part 2 - https://youtu.be/ZWf4P2RmvlY
+* part 3 - https://youtu.be/qtuRO0_OfXU
+* part 4 - https://youtu.be/EwuVip9k1Zc
