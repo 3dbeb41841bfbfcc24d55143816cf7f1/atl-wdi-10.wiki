@@ -118,3 +118,6 @@
 * part 2 - https://youtu.be/ZWf4P2RmvlY
 * part 3 - https://youtu.be/qtuRO0_OfXU
 * part 4 - https://youtu.be/EwuVip9k1Zc
+
+### Express Read and Create
+* https://youtu.be/_AOHXD79uUI
