@@ -120,7 +120,8 @@
 * part 4 - https://youtu.be/EwuVip9k1Zc
 
 ### Express Read and Create
-* https://youtu.be/_AOHXD79uUI
+* part 1 - https://youtu.be/_AOHXD79uUI
+* part 2 - https://youtu.be/YxinHaUda3c
 
 ### w05d03 HW Review : `http` and `express` Servers in Node
 * https://youtu.be/1dOdohtfH2g
