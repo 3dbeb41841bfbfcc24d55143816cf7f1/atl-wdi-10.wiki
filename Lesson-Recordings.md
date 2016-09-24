@@ -125,3 +125,7 @@
 
 ### w05d03 HW Review : `http` and `express` Servers in Node
 * https://youtu.be/1dOdohtfH2g
+
+### W05d05 Put, Delete, and Express Router
+* Put/Delete - https://youtu.be/we5bNzGt5NE
+* Express Router - https://youtu.be/i0Y_EqEv9_c
