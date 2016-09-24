@@ -131,7 +131,7 @@
 * Express Router - https://youtu.be/i0Y_EqEv9_c
 
 ###Review: Express with Christine
-Part 1: https://youtu.be/8QwUJUmcrZU
-Part 2: https://youtu.be/fYYO-etJhMM
-Part 3: https://youtu.be/XJYygh0lp8E
-Github link for completed code: https://github.com/hizegi/express_review
+* Part 1: Node, Express, Read: https://youtu.be/8QwUJUmcrZU
+* Part 2: Controllers, Router, Create: https://youtu.be/fYYO-etJhMM
+* Part 3: Edit, Update, Delete, CSS: https://youtu.be/XJYygh0lp8E
+* Github link for completed code: https://github.com/hizegi/express_review
