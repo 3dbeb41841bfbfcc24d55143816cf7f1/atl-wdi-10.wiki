@@ -135,3 +135,10 @@
 * Part 2: Controllers, Router, Create: https://youtu.be/fYYO-etJhMM
 * Part 3: Edit, Update, Delete, CSS: https://youtu.be/XJYygh0lp8E
 * Github link for completed code: https://github.com/hizegi/express_review
+
+### Mongoose + Embedded Documents
+* https://youtu.be/bLtdPEVWQng
+
+### Mongoose + Express + Postman
+* part I - https://youtu.be/dwlPdY0QD_k
+* part II - 
