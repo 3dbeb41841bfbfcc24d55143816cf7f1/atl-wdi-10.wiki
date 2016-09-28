@@ -141,4 +141,4 @@
 
 ### Mongoose + Express + Postman
 * part I - https://youtu.be/dwlPdY0QD_k
-* part II - 
+* part II - https://youtu.be/AX8tKtOIuc4
