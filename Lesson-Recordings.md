@@ -146,3 +146,4 @@
 ### W06D04 Authentication and Authorization strategies w/ Passport 
 * Morning - https://youtu.be/Hd2nYP4qmuc
 * Afternoon - https://youtu.be/XB9PYmk-NHI
+* Seperate Hour-long Walkthrough - https://www.youtube.com/watch?v=N3YV5szQdEc
