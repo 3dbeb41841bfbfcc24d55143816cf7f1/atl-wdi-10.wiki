@@ -142,3 +142,7 @@
 ### Mongoose + Express + Postman
 * part I - https://youtu.be/dwlPdY0QD_k
 * part II - https://youtu.be/AX8tKtOIuc4
+
+### W06D04 Authentication and Authorization strategies w/ Passport 
+* Morning - https://youtu.be/Hd2nYP4qmuc
+* Afternong - https://youtu.be/XB9PYmk-NHI
