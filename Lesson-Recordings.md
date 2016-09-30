@@ -147,3 +147,7 @@
 * Morning - https://youtu.be/Hd2nYP4qmuc
 * Afternoon - https://youtu.be/XB9PYmk-NHI
 * Separate Hour-long Walkthrough - https://www.youtube.com/watch?v=N3YV5szQdEc
+
+### Reminderly Code Along
+* Part 1 - https://youtu.be/A9esz5TD2HI
+* Part 2 - 
