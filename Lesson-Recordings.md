@@ -154,3 +154,4 @@
 * part 3 - https://youtu.be/RoG_u_Pha04
 * part 4 - https://youtu.be/8wYlIieUtfo
 * part 5 - https://youtu.be/Zn-XLgOYrF4
+* part 6 - https://youtu.be/Q-HKF2eObvQ
