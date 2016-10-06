@@ -155,3 +155,6 @@
 * part 4 - https://youtu.be/8wYlIieUtfo
 * part 5 - https://youtu.be/Zn-XLgOYrF4
 * part 6 - https://youtu.be/Q-HKF2eObvQ
+
+### w06d03 HW Review : Pokedex + Mongoose + Auth
+* https://youtu.be/JB7TYeb0wqk
