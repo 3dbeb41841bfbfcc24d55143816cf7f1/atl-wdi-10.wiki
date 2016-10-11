@@ -158,3 +158,6 @@
 
 ### w06d03 HW Review : Pokedex + Mongoose + Auth
 * https://youtu.be/JB7TYeb0wqk
+
+### w08d02 Angular Directives + Forms + Filters
+* https://youtu.be/u9fILDcgDQI
