@@ -161,3 +161,6 @@
 
 ### w08d02 Angular Directives + Forms + Filters
 * https://youtu.be/u9fILDcgDQI
+
+### w08d03 HW Review: Song Shuffler w/ Angular
+* https://youtu.be/ne2ofLQmaBg
