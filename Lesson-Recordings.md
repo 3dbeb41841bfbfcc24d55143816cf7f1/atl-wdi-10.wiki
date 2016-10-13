@@ -164,3 +164,9 @@
 
 ### w08d03 HW Review: Song Shuffler w/ Angular
 * https://youtu.be/ne2ofLQmaBg
+
+### Angular UI Router
+* https://youtu.be/i5eJiCkVHf0
+
+### Angular Custom Directives
+* 
