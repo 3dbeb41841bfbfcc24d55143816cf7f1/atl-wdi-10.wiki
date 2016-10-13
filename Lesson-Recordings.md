@@ -170,3 +170,6 @@
 
 ### Angular Custom Directives
 * https://youtu.be/wGDDU62lth4
+
+### Angular Services
+* https://youtu.be/f3SRZIrvurI
