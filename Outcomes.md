@@ -7,3 +7,5 @@
 ##Week 3 Session: [Defining Your Brand](https://www.youtube.com/watch?v=iqTjzVdMzJ4&feature=youtu.be)
 
 ##Week 4 Session: [Resume + The Power of Social Media](https://www.youtube.com/watch?v=FqYl9mqT4Wo&feature=youtu.be)
+
+##Week 8 Session: [Publicly Exposed: Sharing Your Talents & Profiles](https://www.youtube.com/watch?v=aXaVPs607q8)
