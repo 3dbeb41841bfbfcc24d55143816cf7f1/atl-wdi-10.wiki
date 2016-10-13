@@ -169,4 +169,4 @@
 * https://youtu.be/i5eJiCkVHf0
 
 ### Angular Custom Directives
-* 
+* https://youtu.be/wGDDU62lth4
