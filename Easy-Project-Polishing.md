@@ -49,9 +49,10 @@ Again doesn't have to be crazy intense with box shadow, hover effects, and bounc
 
 [Designing CSS Buttons Techniques and Resources](https://www.smashingmagazine.com/2009/11/designing-css-buttons-techniques-and-resources/)
 
-## Unordered lists and href's 
+## Unordered lists and hrefs
 
-- Get rid of the bullet styling on list elements with `list-style: none;`
-- Get rid of the default underline and blue color styling on links. 
+Get rid of the bullet styling on list elements with `list-style: none;`
+
+Get rid of the default underline and blue color styling on links. 
 
 
