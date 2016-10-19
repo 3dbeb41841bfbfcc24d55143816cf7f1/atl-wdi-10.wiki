@@ -62,5 +62,5 @@ Setup the middleware to serve a favicon for your project:
 https://github.com/expressjs/serve-favicon
 
 Generate a favicon:
-http://www.favicon.cc/
-http://www.favicon-generator.org/
+- http://www.favicon.cc/
+- http://www.favicon-generator.org/
