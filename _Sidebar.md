@@ -1,6 +1,7 @@
 **Class Resources**
 * [[Outcomes]]
 * [[Lesson Recordings]]
+* [[Easy Project Polishing]]
 
 **References**
 * [[Docs]]
