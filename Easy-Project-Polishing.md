@@ -29,7 +29,7 @@ When you select a font from Google Fonts, it also provides a sidebar that sugges
 
 ### Don't go font crazy
 
-Pick _*one*_ for headers and _*one*_ for the copy. *OR* pick one font and use _*one*_ weight for headers and _*one*_ weight for the copy.
+Pick _**one**_ for headers and _**one**_ for the copy. *OR* pick one font and use _**one**_ weight for headers and _**one**_ weight for the copy.
 
 Avoid cursive type fonts. If you're using colors, make sure it's readable.
 
