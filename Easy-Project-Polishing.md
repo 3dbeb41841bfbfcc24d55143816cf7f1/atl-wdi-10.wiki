@@ -55,4 +55,12 @@ Get rid of the bullet styling on list elements with `list-style: none;`
 
 Get rid of the default underline and blue color styling on links. 
 
+## Favicon
 
+Setup the middleware to serve a favicon for your project:
+
+https://github.com/expressjs/serve-favicon
+
+Generate a favicon:
+http://www.favicon.cc/
+http://www.favicon-generator.org/
