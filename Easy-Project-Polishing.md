@@ -48,3 +48,10 @@ The `pointer` style will change the cursor to -> ![pointer](https://www.kirupa.c
 Again doesn't have to be crazy intense with box shadow, hover effects, and bouncing, but just expanding the width and height a bit, adding a border a background color, etc. 
 
 [Designing CSS Buttons Techniques and Resources](https://www.smashingmagazine.com/2009/11/designing-css-buttons-techniques-and-resources/)
+
+## Unordered lists and href's 
+
+- Get rid of the bullet styling on list elements with `list-style: none;`
+- Get rid of the default underline and blue color styling on links. 
+
+
