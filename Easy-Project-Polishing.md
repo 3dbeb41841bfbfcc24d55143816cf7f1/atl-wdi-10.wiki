@@ -45,7 +45,7 @@ The `pointer` style will change the cursor to -> ![pointer](https://www.kirupa.c
 
 ## Style buttons
 
-Again doesn't have to be crazy intense with box shadow, hover effects, and bouncing, but just expanding the width and height a bit, adding a border a background color, etc. 
+Again doesn't have to be crazy intense with box shadow, hover effects, and bouncing, but just expanding the width and height a bit, adding a border, and a background color, etc. You want to move away from relying on the default styling elements provided by the browser.
 
 [Designing CSS Buttons Techniques and Resources](https://www.smashingmagazine.com/2009/11/designing-css-buttons-techniques-and-resources/)
 
