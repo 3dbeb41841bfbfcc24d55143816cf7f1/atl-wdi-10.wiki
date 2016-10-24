@@ -9,3 +9,5 @@
 ##Week 4 Session: [Resume + The Power of Social Media](https://www.youtube.com/watch?v=FqYl9mqT4Wo&feature=youtu.be)
 
 ##Week 8 Session: [Publicly Exposed: Sharing Your Talents & Profiles](https://www.youtube.com/watch?v=aXaVPs607q8)
+
+##Week 9 Session: [Preparing for the Interview](https://youtu.be/1B8CwpSxhk0)
