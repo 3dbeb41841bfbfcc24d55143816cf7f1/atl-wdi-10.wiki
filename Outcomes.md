@@ -8,7 +8,7 @@
 
 ##Week 4 Session: [Resume + The Power of Social Media](https://www.youtube.com/watch?v=FqYl9mqT4Wo&feature=youtu.be)
 
-##Week 5 Session: [A Day in the Life...Studio Tour @ Vox Media](https://www.youtube.com/watch?v=AYY7rctaw0A&feature=youtu.be_
+##Week 5 Session: [A Day in the Life...Studio Tour @ Vox Media](https://www.youtube.com/watch?v=AYY7rctaw0A&feature=youtu.be_)
 
 ##Week 7 Session: [A Day in the Life...Studio Tour @ Deloitte Digital](https://www.youtube.com/watch?v=OjpuNoxPvBo&feature=youtu.be)
 
