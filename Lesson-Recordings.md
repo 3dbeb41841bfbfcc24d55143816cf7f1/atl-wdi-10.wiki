@@ -173,3 +173,8 @@
 
 ### Angular Services
 * https://youtu.be/f3SRZIrvurI
+
+# Unit 4
+
+Intro to SQL
+* https://youtu.be/oy9ClHR4afs
