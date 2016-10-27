@@ -22,7 +22,7 @@ $`rails db:rollback` you only get one do-over, this command will undo your most 
 
 $`rails db:drop` drops all data from the database, you'll need to run `rails db:create` after this.
 
-$`rails db:seed  run the code in the seed file, used to populate your database
+$`rails db:seed`  run the code in the seed file, used to populate your database
 
 ## Rails Routing commands:
 
