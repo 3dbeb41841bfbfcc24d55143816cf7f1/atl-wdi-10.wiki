@@ -10,7 +10,7 @@ $`rails server` to start the rails server (shorthand: $`rails s`)
 
 $`rails console` to start a REPL that let's you interact with the database using Active Record (shorthand: $`rails c`)
 
-## Rails Migration Commands:
+## Rails Migration/Database Commands:
 
 $`rails db:create` creates you pg database based on the name of your Rails app
 
@@ -22,6 +22,8 @@ $`rails db:rollback` you only get one do-over, this command will undo your most 
 
 $`rails db:drop` drops all data from the database, you'll need to run `rails db:create` after this.
 
+$`rails db:seed  run the code in the seed file, used to populate your database
+
 ## Rails Routing commands:
 
-$`rails routes` list's all available routes in a tabular format
+$`rails routes` lists all available routes in a tabular format
