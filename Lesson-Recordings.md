@@ -136,12 +136,22 @@
 * Part 3: Edit, Update, Delete, CSS: https://youtu.be/XJYygh0lp8E
 * Github link for completed code: https://github.com/hizegi/express_review
 
+### Intro to Mongo
+* https://youtu.be/cg9PEb0Ro_c
+
+### Intro to data modeling
+* https://www.youtube.com/watch?v=4xp174TCOz8
+
 ### Mongoose + Embedded Documents
 * https://youtu.be/bLtdPEVWQng
 
 ### Mongoose + Express + Postman
 * part I - https://youtu.be/dwlPdY0QD_k
 * part II - https://youtu.be/AX8tKtOIuc4
+
+### Ajax in Angular $http
+* part I - https://www.youtube.com/watch?v=1a9yUoifAho
+* part II - https://www.youtube.com/watch?v=5_TdjAckCNI
 
 ### W06D04 Authentication and Authorization strategies w/ Passport 
 * Morning - https://youtu.be/Hd2nYP4qmuc
@@ -175,6 +185,12 @@
 * https://youtu.be/f3SRZIrvurI
 
 # Unit 4
+
+### Intro to Ruby
+* https://www.youtube.com/watch?v=b7NN1kusK_A
+
+### Ruby Classes
+* https://www.youtube.com/watch?v=4gCzEC6ZUPY
 
 ### Intro to SQL
 * https://youtu.be/oy9ClHR4afs
