@@ -9,6 +9,7 @@
 * [[Books, Technical]]
 * [[Books, Culture]]
 * [[Styleguides]]
+* [[Rails Cheat Sheet]]
 
 **Extra Online Material**
 * [[API Aggregators]]
