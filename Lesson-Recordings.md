@@ -178,3 +178,7 @@
 
 ### Intro to SQL
 * https://youtu.be/oy9ClHR4afs
+
+### w10d03 Review
+* Ruby OOP Homework : https://youtu.be/HCmvHJeYMGc
+* Ruby OOP Diagnostic, etc : https://youtu.be/K66rTraxxKU
