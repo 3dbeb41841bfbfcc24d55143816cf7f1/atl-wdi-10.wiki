@@ -198,3 +198,6 @@
 ### w10d03 Review
 * Ruby OOP Homework : https://youtu.be/HCmvHJeYMGc
 * Ruby OOP Diagnostic, etc : https://youtu.be/K66rTraxxKU
+
+### Rails, Active Record, Migrations, and One to Many
+* https://youtu.be/Ry0fYfYUSLQ
