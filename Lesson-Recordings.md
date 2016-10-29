@@ -201,3 +201,6 @@
 
 ### Rails, Active Record, Migrations, and One to Many
 * https://youtu.be/Ry0fYfYUSLQ
+
+### Weekend Ruby on Rails HW: before_action
+* https://youtu.be/ug0-HfngLNw
