@@ -208,3 +208,6 @@
 ### w11d01 Many-to-Many Relationships in Rails + Heroku Deployment
 * part 1 - https://youtu.be/4yx3Lnngpr0
 * part 2 - https://youtu.be/6D56xabjP-E
+
+### Review of w10d05 Homework
+* https://youtu.be/kGYMNf10A6I
