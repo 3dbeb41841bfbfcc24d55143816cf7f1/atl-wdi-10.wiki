@@ -211,3 +211,6 @@
 
 ### Review of w10d05 Homework
 * https://youtu.be/kGYMNf10A6I
+
+### W11D02 Rails Day Part III
+* Afternoon Auth Rails - https://www.youtube.com/watch?v=sR7KzRSf8SE&list=PLajjpkrgs2JfyeSJamygRNl8_L1dZE0_L&index=8
