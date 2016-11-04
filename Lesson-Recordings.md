@@ -190,7 +190,8 @@
 * https://www.youtube.com/watch?v=b7NN1kusK_A
 
 ### Ruby Classes
-* https://www.youtube.com/watch?v=4gCzEC6ZUPY
+* Classes https://www.youtube.com/watch?v=4gCzEC6ZUPY
+* Inheritance https://youtu.be/ImSMf4lb7Ek
 
 ### Intro to SQL
 * https://youtu.be/oy9ClHR4afs
@@ -204,6 +205,7 @@
 
 ### w10d05 Rails CRUD DAY
 * https://youtu.be/sNpSlFjAQqs
+* https://youtu.be/R2xwbx6x0yk
 
 ### Weekend Ruby on Rails HW: before_action
 * https://youtu.be/ug0-HfngLNw
