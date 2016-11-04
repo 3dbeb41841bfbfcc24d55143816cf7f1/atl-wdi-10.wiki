@@ -202,6 +202,9 @@
 ### Rails, Active Record, Migrations, and One to Many
 * https://youtu.be/Ry0fYfYUSLQ
 
+### w10d05 Rails CRUD DAY
+* https://youtu.be/sNpSlFjAQqs
+
 ### Weekend Ruby on Rails HW: before_action
 * https://youtu.be/ug0-HfngLNw
 
@@ -213,4 +216,5 @@
 * https://youtu.be/kGYMNf10A6I
 
 ### W11D02 Rails Day Part III
+* Finish Fridays Lab - https://youtu.be/_wod8eqCO-o
 * Afternoon Auth Rails - https://www.youtube.com/watch?v=sR7KzRSf8SE&list=PLajjpkrgs2JfyeSJamygRNl8_L1dZE0_L&index=8
