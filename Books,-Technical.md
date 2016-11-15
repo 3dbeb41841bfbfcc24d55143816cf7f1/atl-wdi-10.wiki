@@ -13,6 +13,7 @@ _Many of the following are available via pdf_
 - **Javascript the Good Parts** by Douglas Crockford
 - **Secrets of the Javascript Ninja** by John Resig and Bear Bibeault
 - **Eloquent Javascript** (http://eloquentjavascript.net/) by Marijn Haverbeke
+- **You don't know JS** (https://github.com/getify/You-Dont-Know-JS)
 
 #### Ruby
 - **Programming Ruby: The Pragmatic Programmer's Guide** (aka 'the pick-axe book') by Dave Thomas, with Chad Fowler and Andy Hunt
