@@ -1,7 +1,7 @@
 #### Ruby
 ##### _Podcasts_
-- Ruby Rogues (https://devchat.tv/ruby-rogues/)
-- Ruby Book Cluck (http://rubybookclub.com/_
+- [Ruby Rogue](https://devchat.tv/ruby-rogues/)
+- Ruby Book Club (http://rubybookclub.com/_
 
 ##### _Screen Casts_
 - Rails Casts (http://railscasts.com)
