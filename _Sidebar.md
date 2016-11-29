@@ -17,3 +17,6 @@
 * [[Interactive Learning]]
 * [[Written Tutorials & Blog Posts]]
 * [[Podcasts Screencasts]]
+
+**Student Created Resources**
+* [[Sample: by Colin Hart]
