@@ -19,4 +19,4 @@
 * [[Podcasts Screencasts]]
 
 **Student Created Resources**
-* [[Sample: by Colin Hart]
+* [[Sample: by Colin Hart]]
