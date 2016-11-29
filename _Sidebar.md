@@ -2,6 +2,7 @@
 * [[Outcomes]]
 * [[Lesson Recordings]]
 * [[Easy Project Polishing]]
+* [[Bug Journal]]
 
 **References**
 * [[Docs]]
