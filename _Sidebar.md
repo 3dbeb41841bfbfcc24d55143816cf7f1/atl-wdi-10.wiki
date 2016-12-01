@@ -3,6 +3,7 @@
 * [[Lesson Recordings]]
 * [[Easy Project Polishing]]
 * [[Bug Journal]]
+* [[Youtube Channels]]
 
 **References**
 * [[Docs]]
