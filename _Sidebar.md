@@ -1,9 +1,13 @@
 **Class Resources**
 * [[Outcomes]]
 * [[Lesson Recordings]]
+* [[GA Youtube Content]]
+* [[Student Handbook ]]
+* [[How to Submit Homework]]
+* [[How to push and pull from GitHub]]
+* [[How to ask for help (Submiting Bug Reports)]]
 * [[Easy Project Polishing]]
 * [[Bug Journal]]
-* [[GA Youtube Content]]
 
 **References**
 * [[Docs]]
