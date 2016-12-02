@@ -6,6 +6,7 @@
 * [[How to Submit Homework]]
 * [[How to push and pull from GitHub]]
 * [[How to ask for help (Submiting Bug Reports)]]
+* [[How to add a page to the wiki]]
 * [[Easy Project Polishing]]
 * [[Bug Journal]]
 
