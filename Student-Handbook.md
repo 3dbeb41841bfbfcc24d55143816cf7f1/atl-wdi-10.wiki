@@ -1,61 +1,65 @@
-#Student Handbook
 #WDIR-MATEY
-##December 5, 2016 - March 22, 2016
-##Except: September 5  (Labor Day), November 11(Veterans Day)
+####December 5, 2016 - March 22, 2016
+##Except: January 16, 2016 and February 20, 2016
 
 
-Student Expectations
-10:00am EDT -- Be Signed on to Zoom, Cloud9 and Slack.
+###Student Expectations
+10:00am EDT -- Be Signed on to Zoom and Slack.
 10:00am EDT -- Homework must be submitted no later than 10am the following morning.
 6:00pm EDT -- Be present and active in class 10am-6pm.
 
-Attendance Policy
+###Attendance Policy
 2 late arrivals = 1 absence.  15 minutes late results in a tardy. Late arrival is a result of not being logged on to Zoom, Cloud9, and Slack by 10:15 am EDT
 Missing part of the day of class counts as ½ day absence
 Students can have no more than 2 absences
 
-Requirements for Course Completion
+###Requirements for Course Completion
 To receive outcome support and a letter of completion, the following requirements must be met:
 1. Homework submission needs to be at 80% or higher
 2. Attendance must be consistent (please see the Attendance Policy)
 3. All unit projects need be submitted and presented to the instructional team and should meet project rubric expectations
 
-The 5 E’s for How to Succeed in an Online Course
-Establish a dedicated, quiet, comfortable workspace
+###The 5 E’s for How to Succeed in an Online Course
+####Establish a dedicated, quiet, comfortable workspace
 You are in the classroom. It just happens to be in your home. It will be really important to have a set up that lets you step out of your home and into your classroom. Setting up a desk in a quiet place in your home can help put you in the learning mindspace. You will be interacting and talking with your instructors and classmates throughout the day, so it is important that you are able to do so from your setup. Also, a comfortable chair goes a long way! You’ll be at your desk for almost 8 hours a day — make sure to have a chair you can sit in for that entire time!
-Enhance your focus
+
+####Enhance your focus
 The temptation to do other things during class may never go away. There are too many cat videos out there for that to happen. Instead, do your best to remove any potential distractions from your workspace. Allow yourself to check your phone and other websites only at breaks in the class. On your computer, close out other tabs and programs other than what you need to have open for the class. If you need help to stop surfing other websites, there are actually plugins you can download that will lock you out of websites of your choosing for a specific time. Read about 5 options for Chrome here. Set yourself goals along the way that help you get better at eliminating distractions. This will take some practice and will not only benefit you now but also when you start your career as a web developer.
-Engage with the class
+
+####Engage with the class
 Jump into this. You will get out of this class what you put into it. Have fun. Support your classmates by commenting on their work. Ask your instructors and classmates questions on Slack or during standups. Attempt to do all activities and answer all questions regardless of who might have already answered in Slack. Don’t worry about making mistakes - that’s one of the best ways for you to learn. This experience is going to feel a bit strange at first if you’ve never taken an online class like this before (and given the way we’ve developed this course, you probably haven’t). We have built this course to keep you constantly engaged and to apply what you’re learning.
-Energize yourself 
+
+####Energize yourself 
 So much of your success will be about staying motivated throughout the day, and your energy level will affect that. Keep healthy snacks such as fruits and almonds on hand for when your energy level starts to wane. Also, hydrate constantly! During breaks or whenever your energy level is getting low, do some jumping jacks to wake up. Twenty-five jumping jacks can go a long way to getting your blood pumping and your energy level back up. Also, consider using a blue light decreasing app, such as f.lux.  It decreases your screen's blue light as the sun goes down to keep screen time from negatively impacting your sleep cycle. A good night’s rest will go a long way to keeping you energized the next day.
-Escape your house at least once a day
+
+####Escape your house at least once a day
 You wake up. You are in class all day. You eat. You go to sleep. Repeat the process the next day. It is very easy to get in this routine. We encourage you to get outside at least once a day, otherwise home and work will start to feel like the same thing. Go out for a walk, bike ride, or drive. Go to a restaurant for dinner. Visit a friend. Find some reason to leave the house at least once a day to ensure that you stay motivated throughout the class and don’t feel like being at home means you’re always at work. Getting away even for an hour at the end of the day can help you delineate being at work and being at home.
 
 
 
-Communication
+###Communication
 If you have a question during a lesson or lab:
-Post your questions or comments in the wdir-r2d2 Slack classroom. Questions will be addressed by the instructors who are active for the lesson.
-To reduce noise and confusion, students will remain muted unless told otherwise by the instructor. If called upon to speak the instructor will unmute and mute the student. You may also manually mute and unmute yourself.
-If you are having a technical issue, you can send a direct message to your support Instructor, Christine @christineyi. Instructor roles, including who is on Slack support, will be posted on Slack at the start of each lesson.
-Please do not send a direct message to the on-camera instructor while the lesson is taking place. 
+- Post your questions or comments in the `wdir-matey` Slack classroom. Questions will be addressed by the instructors who are active for the lesson.
+- To reduce noise and confusion, students will remain muted unless told otherwise by the instructor. If called upon to speak the instructor will unmute and mute the student. You may also manually mute and unmute yourself.
+- If you are having a technical issue, you can send a direct message to your support Instructor, Christine @christineyi. Instructor roles, including who is on Slack support, will be posted on Slack at the start of each lesson.
+- Please do not send a direct message to the on-camera instructor while the lesson is taking place. 
+
 Ways to communicate with other students:
-Make your own Zoom meeting room
-Send a Slack Direct Message
-Make a Slack Call
-Collaboration mode on Cloud9
-If you have a question about material between the hours of 6:30pm - 9:30pm EDT:
-Please contact the Teaching Assistant (TA), Derek Jacobi on Slack @derekjacobi21 
-If you are unable to avoid being late or need to request an absence:
+- Make your own Zoom meeting room
+- Send a Slack Direct Message
+- Make a Slack Call
+
+##### If you have a question about material between the hours of 6:30pm - 9:30pm EDT:
+Please contact the Teaching Assistant (TA), Derek Jacobi on Slack @jessemills0
+#####If you are unable to avoid being late or need to request an absence:
 Contact Christine Yi (IA) via email christine.yi@generalassemb.ly
-If you are unable to connect to the internet: 
-Contact the instructional team via email from your phone so that we can setup a backup plan for you: marc@generalassemb.ly, thom.page@generalassemb.ly, colin.hart@generalassemb.ly, christine.yi@generalassemb.ly, matt.brendzel@generalassemb.ly
-NOTE: If you do not have a smartphone, let us know immediately.
+#####If you are unable to connect to the internet: 
+Contact the instructional team via email from your phone so that we can setup a backup plan for you: marc@generalassemb.ly, colin.hart@generalassemb.ly, christine.yi@generalassemb.ly, matt.brendzel@generalassemb.ly
+#####NOTE: If you do not have a smartphone, let us know immediately.
 
 
 
-Student Conduct and Dismissal
+###Student Conduct and Dismissal
 General Assembly is a community of learners. Should a student be disruptive to the community, he or she may be asked to leave. Examples of disruption include, but are not limited to:
 
 
@@ -69,7 +73,7 @@ Students dismissed due to disruptive and/or disrespectful conduct will not be re
 
 
 
-Equal Opportunity
+###Equal Opportunity
 General Assembly is an equal opportunity organization and does not discriminate based on sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, or other categories protected by law of the states in which we operate. 
 
 
@@ -83,7 +87,7 @@ Students who seek accommodations related to a disability should contact their Pr
 
 
 
-Plagiarism Policy
+###Plagiarism Policy
 General Assembly, and your instructional team, take plagiarism very seriously. The code you write in class should reflect your current understanding of the material, and should be representative of your own original thoughts. That said, you will often be required to use code that’s not yours to string these thoughts together, or to provide additional functionality.   
 
 
@@ -92,42 +96,42 @@ Additionally, if you do include any code that you didn’t write in your project
 Created by Zoe Silverman, last modified by Samantha Barrow on Apr 14, 2016
  
  
-Definition
+#####Definition
 Simply put, plagiarism involves both stealing someone else's work or idea and lying about it afterward; an act of cheating.  Plagiarised work includes turning in code that you didn’t write or building someone else’s idea without giving credit.  As broken down by Plagiarism.org, to “plagiarise” is to:
 Steal and pass off (the ideas or words of another) as one's own
 Use (another's production) without crediting the source
 Commit literary or code theft
 Present as new and original an idea or product derived from an existing source
 
-Policy
+#####Policy
 General Assembly has a zero tolerance policy towards plagiarism and cheating.  It is destructive to classroom culture, and exhibits a clear lack of respect for classmates, instructors, the company, and the greater community.  Any work considered to have been plagiarised will not be accepted and will not count towards graduation requirements.  If a project exhibits evidence of plagiarism or cheating, the student will not be able to display the project at a GA-sponsored class “science fair” or “meet & greet.”  Any student found plagiarising or attempting to plagiarise will be disciplined accordingly (including but not limited to removal from class).
  
 Open source code is inherently open and usually available for free use to modify and implement into any non-commercial project.  However, please review their license and usage guidelines, give credit to the project and/or author, and do not try to hide or disguise the usage of such code.
  
 All of the following are considered plagiarism or cheating:
-Turning in work that is not your own.
-Turning in someone else's work as your own.
-Hiring, or paying someone to do your work for you.
-Copying words or code without giving credit.
-Building or copying someone else’s idea without their knowledge or giving credit.
-Giving incorrect information about a source.
-Changing words, variable names, etc. but copying the code or files of a source without giving credit.
-Copying so many ideas or code blocks from a source that it makes up the majority of your work, whether you give credit or not.
-Failing to put a quotation in quotation marks.
+- Turning in work that is not your own.
+- Turning in someone else's work as your own.
+- Hiring, or paying someone to do your work for you.
+- Copying words or code without giving credit.
+- Building or copying someone else’s idea without their knowledge or giving credit.
+- Giving incorrect information about a source.
+- Changing words, variable names, etc. but copying the code or files of a source without giving credit.
+- Copying so many ideas or code blocks from a source that it makes up the majority of your work, whether you give credit or not.
+- Failing to put a quotation in quotation marks.
  
-NOTES:
+#####NOTES:
 A source can be considered anything found on the internet (i.e. Stack Overflow, GitHub, etc.), an instructor, or another classmate.
 Plagiarism is NOT the same as copyright infringement
 
-How to avoid plagiarism
-Don’t copy a classmate’s work by looking at their published work, homework repository, works in progress, or looking at their screen.  If you need help, ask for it.
-Don’t build an idea that is not yours without the source’s prior knowledge and consent.
-Check for a project’s license.  Some common ones include MIT License, Creative Commons, and GNU GPL.
-Give credit to the code you’ve borrowed or adapted.  At a minimum, put a link to the source in a code comment.
-GA expects all course students to be able to explain the usage, meaning, and/or implementation of any code submitted and declared work of the student.
-If you’re ever in doubt or unsure, talk to your instructor.
+#####How to avoid plagiarism
+- Don’t copy a classmate’s work by looking at their published work, homework repository, works in progress, or looking at their screen.  If you need help, ask for it.
+- Don’t build an idea that is not yours without the source’s prior knowledge and consent.
+- Check for a project’s license.  Some common ones include MIT License, Creative Commons, and GNU GPL.
+- Give credit to the code you’ve borrowed or adapted.  At a minimum, put a link to the source in a code comment.
+- GA expects all course students to be able to explain the usage, meaning, and/or implementation of any code submitted and declared work of the student.
+- If you’re ever in doubt or unsure, talk to your instructor.
 
-Examples of Plagiarism
+#####Examples of Plagiarism
 Looking over someone’s shoulder and copying what they have done.
 Paying or asking someone to do your work for you.
 Implementing a CSS framework like Skeleton, but renaming some classes and keywords to pass it off as your own.
@@ -161,7 +165,7 @@ Using boilerplate / "starter" code from a library, e.g. Google Maps
 
 
 
-Day Overview
+### Day Overview
 This is a meant to be a typical day (except Wednesdays) when not in a project week. All times are Eastern Daylight Time.
 
 
@@ -202,7 +206,7 @@ Standup (Team meeting)
 5:45-6pm
 Introduction of Homework & Exit Tickets
 Exit tickets will be sent out 3 times per week. These are quick check-ins to gather feedback on instruction and lessons.
-6-9pm (Optional)
+7-10pm (Optional)
 Teaching Assistant will be available for evening homework support through chat, video and audio
 
 
@@ -241,87 +245,50 @@ Students can schedule a weekly 1:1 with their instructor team leader through Sla
 
 
 
-WDI Unit Flow 
+### WDI Unit Flow 
 Note: this timeline is subject to change
 
 
-UNIT 1: HTML, Javascript, CSS
-Week 1
-August 22 - August 26
-Topics & Skills
+####UNIT 1: HTML, Javascript, CSS
+#####Week 1 Topics & Skills
 Introduction to WDI
 Git and Github
 Command Line
 HTML
 Introduction to CSS
 Introduction to JavaScript
-Week 2
-August 29 - September 2
-Topics & Skills
+#####Week 2 Topics & Skills
 DOM Manipulation
 Responsive Design
 Events / Callbacks
 Javascript Objects
 Layout with CSS
 Click Events
-Week 3
-September 5 - September 9
-(No class September 5 for Labor Day)
-Topics & Skills
+##### Week 3 Project
+##### Week 4 Topics & Skills
 Web Typography
 Constructor Functions
 Animation with CSS
 Fonts
 jQuery
 OOP
-Week 4
-September 12 - September 16
-Topics & Skills
-Flex Boxes
-
-
-** Project 1 **
 
 
 
-
-
-
-
-
-
-
-UNIT 2: Back End Framework
-Week 5
-September 19 - September 23
-Topics & Skills
+####UNIT 2: Back End Framework
+#####Week 5 Topics & Skills
 Node.js
 CRUD
 Routing (Express)
-
-
 Views
-
-
-Week 6
-September 26 - September 30
-Topics & Skills
+#####Week 6 Topics & Skills
 Authentication
 ** Project 2 **
 MongoDB
-
-
 Mongoose
 
-
-
-
-
-
-UNIT 3: Front End Framework
-Week 7
-October 3 - October 7
-Topics & Skills
+####UNIT 3: Front End Framework
+#### Week 7 Topics & Skills
 Project 2 Demonstrations
 
 
