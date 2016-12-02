@@ -17,9 +17,9 @@
 
 ###Requirements for Course Completion
 To receive outcome support and a letter of completion, the following requirements must be met:
-1. Homework submission needs to be at 80% or higher
-2. Attendance must be consistent (please see the Attendance Policy)
-3. All unit projects need be submitted and presented to the instructional team and should meet project rubric expectations
+- 1. Homework submission needs to be at 80% or higher
+- 2. Attendance must be consistent (please see the Attendance Policy)
+- 3. All unit projects need be submitted and presented to the instructional team and should meet project rubric expectations
 
 ###The 5 E’s for How to Succeed in an Online Course
 ####Establish a dedicated, quiet, comfortable workspace
