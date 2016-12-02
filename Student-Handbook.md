@@ -165,70 +165,78 @@ Using boilerplate / "starter" code from a library, e.g. Google Maps
 This is a meant to be a typical day (except Wednesdays) when not in a project week. All times are Eastern Daylight Time.
 
 
-9:45-10am 
-Welcome to the day
-Students will sign into Slack, Zoom, and Cloud9 for the learning objectives and agenda for the day.
-10:00-11am 
-Morning Exercises*
-Students will attend instructor-led morning exercises. The instructor will go through morning exercises with the students to prep them for the day’s lessons. 
+*9:45-10am* 
+- Welcome to the day
+- Students will sign into Slack, Zoom, and Cloud9 for the learning objectives and agenda for the day.
 
-
+*10:00-11am*
+- Morning Exercises
+- Students will attend instructor-led morning exercises. The instructor will go through morning exercises with the students to prep them for the day’s lessons. 
 *On Friday mornings, there will be a quiz to test your understanding of class material.
-11am-11:15am
-Standup (Team meeting)
-Standup will take place on Zoom with all students and the instructor on camera and microphone. These small groups will act as mini-teams for the classes. Each person will have an instructor acting as his/her dedicated team leader. These team meetings will allow the instructor to monitor student progress.
-11:15am-1:30pm*
-Morning Lesson
-The Zoom link for the morning lesson will be posted in Slack for students to join. At this point, students will run the video conference (Zoom) in the background and will follow the deck and lesson in the Slack chat window. These communication platforms will be on the student’s primary computer monitor. On the external monitor will be the student’s interactive coding environment (Cloud9).
+
+*11am-11:15am*
+- Standup (Team meeting)
+- Standup will take place on Zoom with all students and the instructor on camera and microphone. These small groups will act as mini-teams for the classes. Each person will have an instructor acting as his/her dedicated team leader. These team meetings will allow the instructor to monitor student progress.
+
+*11:15am-1:30pm*
+- Morning Lesson
+- The Zoom link for the morning lesson will be posted in Slack for students to join. At this point, students will run the video conference (Zoom) in the background and will follow the deck and lesson in the Slack chat window. These communication platforms will be on the student’s primary computer monitor. On the external monitor will be the student’s interactive coding environment (Cloud9).
+
+*1:30-2:30pm*
+- Lunch
+
+*2:30-3pm*
+- Morning Exercise Review
+
+*3:00-4:20pm*
+- Afternoon Lesson
+
+*4:20-4:30pm*
+- Student Break
+
+*4:30-5:30pm*
+- Lab
+- Afternoon Instructor will provide students with the lab assignment. Students will use Slack, Zoom, and Cloud9 to work on their own or with each other. 
+- Instructors will be unavailable for the first 30 minutes of lab to encourage you to work out solutions on your own, but will return and be available for questions and help from 5:00 to 5:30pm
+
+*5:30-5:45pm*
+- Standup (Team meeting)
+
+*5:45-6pm*
+- Introduction of Homework & Exit Tickets
+- Exit tickets will be sent out 3 times per week. These are quick check-ins to gather feedback on instruction and lessons.
+
+*7-10pm (Optional)*
+- Teaching Assistant will be available for evening homework support through chat, video and audio
 
 
-*10 min break around 12pm
-1:30-2:30pm
-Lunch
-2:30-3pm
-Morning Exercise Review
-3:00-4:20pm
-Afternoon Lesson
-4:20-4:30pm
-Student Break
-4:30-5:30pm
-Lab
-Afternoon Instructor will provide students with the lab assignment. Students will use Slack, Zoom, and Cloud9 to work on their own or with each other. 
+This is a meant to be a typical *Wednesday* when not in a project week. All times are Eastern Daylight Time.
+*9:45-10am*
+- Welcome to the day
+- Students will sign into Slack, Zoom, and Cloud9 for the learning objectives and agenda for the day.
 
-
-Instructors will be unavailable for the first 30 minutes of lab to encourage you to work out solutions on your own, but will return and be available for questions and help from 5:00 to 5:30pm
-5:30-5:45pm
-Standup (Team meeting)
-5:45-6pm
-Introduction of Homework & Exit Tickets
-Exit tickets will be sent out 3 times per week. These are quick check-ins to gather feedback on instruction and lessons.
-7-10pm (Optional)
-Teaching Assistant will be available for evening homework support through chat, video and audio
-
-
-This is a meant to be a typical Wednesday when not in a project week. All times are Eastern Daylight Time.
-9:45-10am 
-Welcome to the day
-Students will sign into Slack, Zoom, and Cloud9 for the learning objectives and agenda for the day.
-10:00am-1:30pm 
-Morning Review Session
+*10:00am-1:30pm *
+- Morning Review Session
 
 
 The Zoom link for the morning review session will be posted in Slack for students to join. At this point, students will run the video conference (Zoom) in the background and will follow the deck and lesson in the Slack chat window. These communication platforms will be on the student’s primary computer monitor. On the external monitor will be the student’s interactive coding environment (Cloud9). 
 
 
-Wednesday is a day for students to reflect on the last week, and ask questions about the material covered so far. Students are encouraged to submit topics for review and to patch over what they might have missed the first time around. Wednesday reviews will also include exercises relevant to the current material.
-1:30-2:30pm
-Lunch
-2:30-4:30pm
-Outcomes Lesson with Career Coach
+*Wednesday* is a day for students to reflect on the last week, and ask questions about the material covered so far. Students are encouraged to submit topics for review and to patch over what they might have missed the first time around. Wednesday reviews will also include exercises relevant to the current material.
+
+*1:30-2:30pm*
+- Lunch
+
+*2:30-4:30pm*
+- Outcomes Lesson with Career Coach
 
 
 Join your weekly Outcomes lesson in the #wdir-r2d2-outcomes Slack channel. The Zoom link for the Outcomes session will be posted in Slack. Students will run Zoom on their external monitor and will follow the deck and lesson in the Slack chat window.
 
 
 Outcomes programming will focus on the best practices for job seeking and will provide you opportunities to participate in panel discussions and do virtual tours of companies. 
-6-9pm (Optional)
+
+*6-9pm (Optional)*
 Teaching Assistant will be available for evening homework support through chat, video and audio
 
 
