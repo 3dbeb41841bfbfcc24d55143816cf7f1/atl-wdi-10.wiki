@@ -1,6 +1,6 @@
 #WDIR-MATEY
 ####December 5, 2016 - March 22, 2016
-##Except: January 16, 2016 and February 20, 2016
+####Except: January 16, 2016 and February 20, 2016
 
 
 ###Student Expectations
