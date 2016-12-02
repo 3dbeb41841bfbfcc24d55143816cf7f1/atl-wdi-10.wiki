@@ -5,13 +5,15 @@
 
 ###Student Expectations
 10:00am EDT -- Be Signed on to Zoom and Slack.
+
 10:00am EDT -- Homework must be submitted no later than 10am the following morning.
+
 6:00pm EDT -- Be present and active in class 10am-6pm.
 
 ###Attendance Policy
-2 late arrivals = 1 absence.  15 minutes late results in a tardy. Late arrival is a result of not being logged on to Zoom, Cloud9, and Slack by 10:15 am EDT
-Missing part of the day of class counts as ½ day absence
-Students can have no more than 2 absences
+- 2 late arrivals = 1 absence.  15 minutes late results in a tardy. Late arrival is a result of not being logged on to Zoom, Cloud9, and Slack by 10:15 am EDT
+- Missing part of the day of class counts as ½ day absence
+- Students can have no more than 2 absences
 
 ###Requirements for Course Completion
 To receive outcome support and a letter of completion, the following requirements must be met:
@@ -274,7 +276,6 @@ jQuery
 OOP
 
 
-
 ####UNIT 2: Back End Framework
 #####Week 5 Topics & Skills
 Node.js
@@ -290,115 +291,38 @@ Mongoose
 ####UNIT 3: Front End Framework
 #### Week 7 Topics & Skills
 Project 2 Demonstrations
-
-
 AJAX
-
-
 Angular Basics
-
-
-Week 8
-October 10 - October 14
+####Week 8
 Topics & Skills
 Services
-
-
 MEAN Stack
-
-
 ** Project 3 **
 
-
-
-
-
-
-UNIT 4: Ruby on Rails
-Week 9
-October 17 - October 21
-Topics & Skills
+####UNIT 4: Ruby on Rails
+#####Week 9
 Project 3 Demos
-
-
 Intro to Ruby
-
-
 Intro to SQL
-
-
-Week 10
-October 24 - October 28
-Topics & Skills
+#####Week 10 Topics & Skills
 Advanced Ruby
-
-
 Ruby on Rails
-
-
-Week 11
-October 31 - November 4
-Topics & Skills
+#####Week 11 Topics & Skills
 Rails Mini Project
-
-
 Rails Backend as a Service
 
-
-
-
-UNIT 5: FINAL PROJECTS
-Week 12
-November 7 - November 11
-(No class November 11 for Veterans Day)
-Topics & Skills
+####UNIT 5: FINAL PROJECTS
+##### Week 12 Topics & Skills
 Final Projects
-
-
 Optional Topics
-
-
-
-
-
-
-Week 13
-November 14 - November 18
-
-
-Topics & Skills
+#####Week 13 Topics & Skills
 Final Projects
-
-
 Optional Topics
-
-
-
-
-
-
-Week 14
-November 21 - November 22
-Topics & Skills
+##### Week 14 Topics & Skills
 Final Project Demos
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Outcomes
+###Outcomes
 The goal of Outcomes is to arm you with the tools and skills needed to navigate the job market and land 
 a position as web developer! Each of you will meet with your Career Coach to shape and develop your career search. Outcomes programming will be a blend of live Outcomes Sessions, Small-Groups, and 1:1 sessions, combined with portfolio work in the Outcomes Circuits. During live sessions, you will learn best practices for job seeking, participate in panel discussions, and tour companies. You will use the Outcomes Circuit to complete and  submit your weekly projects.  For questions regarding Outcomes, reach out to your Career Coach Eric Hedgal (coacheric@generalassemb.ly).
 
