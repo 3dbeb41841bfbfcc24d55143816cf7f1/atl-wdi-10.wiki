@@ -1,6 +1,6 @@
 #WDIR-MATEY
-####December 5, 2016 - March 22, 2016
-####Except: January 16, 2016 and February 20, 2016
+###December 5, 2016 - March 22, 2016
+###Except: January 16, 2016 and February 20, 2016
 
 
 ###Student Expectations
@@ -161,12 +161,6 @@ Using a Ruby gem
 
 Using boilerplate / "starter" code from a library, e.g. Google Maps
 
-
-
-
-
-
-
 ### Day Overview
 This is a meant to be a typical day (except Wednesdays) when not in a project week. All times are Eastern Daylight Time.
 
@@ -241,7 +235,7 @@ Teaching Assistant will be available for evening homework support through chat, 
 
 
 
-Scheduling 1:1s
+##### Scheduling 1:1s
 Students can schedule a weekly 1:1 with their instructor team leader through Slack
 1:1s will be 15 min long and focused on monitoring progress, well being, and motivation.  Technical and conceptual questions regarding course content, as well as help with projects/homework/labs, should be addressed to the evening TA.
 
@@ -327,44 +321,18 @@ The goal of Outcomes is to arm you with the tools and skills needed to navigate 
 a position as web developer! Each of you will meet with your Career Coach to shape and develop your career search. Outcomes programming will be a blend of live Outcomes Sessions, Small-Groups, and 1:1 sessions, combined with portfolio work in the Outcomes Circuits. During live sessions, you will learn best practices for job seeking, participate in panel discussions, and tour companies. You will use the Outcomes Circuit to complete and  submit your weekly projects.  For questions regarding Outcomes, reach out to your Career Coach Eric Hedgal (coacheric@generalassemb.ly).
 
 
+### Contact Information
+The best way to contact your instructors is by using the WDIR-Matey Slack Channel. If the content is private, please send a direct message on Slack.
 
 
-
-
-
-
-
-
-Contact Information
-The best way to contact your instructors is by using the WDIr-r2d2 Slack Channel. If the content is private, please send a direct message on Slack.
-
-
-Instructional Leads
-Instructional Associates
-Teaching Assistants
-Outcomes Coach
-Program Producers
-Marc Wight
-@marc
-Matt Brendzel
-@matt_brendzel
-Derek Jacobi
-@derekjacobi21
-Coach Eric
-@coacheric
-Meghan Roach
-@ga_meghan
-Thom Page
-@thom000
-Christine Yi
-@christineyi
-Karolina Rafalski
-Coach Seth
-@seth
-
-
-Colin Hart
-@colinhart
+Marc Wight @marc
+Matt Brendzel @matt_brendzel
+Jesse Mills @jessemills0
+Coach Eric @coacheric
+Maya Jimenez @maya
+Christine Yi @christineyi
+Colin Hart @colinhart
+Samuel Weisse @arcdeamonoffire
 
 
 
