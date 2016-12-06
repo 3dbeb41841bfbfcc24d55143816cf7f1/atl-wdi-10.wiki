@@ -18,7 +18,7 @@ Clicking the save page button on the bottom right will save your page.
 
 Click the pen icon to the right of `Class Resources` in the Sidebar. It will take you to page that looks like this:
 
-![](http://i.imgur.com/itW4w.png)
+![](http://i.imgur.com/JqmVsT7)
 
 To add a link to the page you just created. Scroll down till you see:
 
