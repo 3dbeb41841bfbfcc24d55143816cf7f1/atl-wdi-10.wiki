@@ -1,0 +1,30 @@
+# Creating a new page
+
+Click the big green button in the top left corner, "New Page."
+
+![](http://imgur.com/a/itW4w)
+
+That button will take you to page that looks like this:
+
+![](http://imgur.com/a/itW4w)
+
+From here you can add a title to your post and write the content in the body.
+
+Clicking the save page button on the bottom right will save your page.
+
+# Adding the page to the Wiki Sidebar
+
+![](http://imgur.com/a/itW4w)
+
+Click the pen icon to the right of `Class Resources` in the Sidebar. It will take you to page that looks like this:
+
+![](http://imgur.com/a/itW4w)
+
+To add a link to the page you just created. Scroll down till you see:
+
+```
+**Student Created Resources**
+* [[Sample: by Colin Hart]]
+```
+
+Under `* [[Sample: by Colin Hart]]` copy the syntax of `* [[  ]]`. Inside the double brackets write the title of the page you just created, It needs to be written _exactly the same._ Then click `Save Page` at the bottom right.
