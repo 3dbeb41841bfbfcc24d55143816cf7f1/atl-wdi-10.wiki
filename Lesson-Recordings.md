@@ -1,5 +1,8 @@
 # Unit 1
 
+[Git + GitHub Intro]()
+[Intro to Javascript + Control Flow]()
+
 
 # Unit 2
 
