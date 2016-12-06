@@ -2,7 +2,7 @@
 
 Click the big green button in the top left corner, "New Page."
 
-![](http://imgur.com/a/itW4w)
+![](http://i.imgur.com/itW4w.png)
 
 That button will take you to page that looks like this:
 
@@ -14,11 +14,11 @@ Clicking the save page button on the bottom right will save your page.
 
 # Adding the page to the Wiki Sidebar
 
-![](http://imgur.com/a/itW4w)
+![](http://i.imgur.com/itW4w.png)
 
 Click the pen icon to the right of `Class Resources` in the Sidebar. It will take you to page that looks like this:
 
-![](http://imgur.com/a/itW4w)
+![](http://i.imgur.com/itW4w.png)
 
 To add a link to the page you just created. Scroll down till you see:
 
