@@ -6,7 +6,7 @@ Click the big green button in the top left corner, "New Page."
 
 That button will take you to page that looks like this:
 
-![](http://imgur.com/a/itW4w)
+![](http://imgur.com/dT7d7wZ)
 
 From here you can add a title to your post and write the content in the body.
 
