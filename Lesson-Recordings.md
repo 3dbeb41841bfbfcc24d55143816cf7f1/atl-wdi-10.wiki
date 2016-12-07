@@ -6,7 +6,7 @@
 
 [w01d02 - Javascript Control Flow part 1](https://youtu.be/fT-HhB_3pLQ)
 
-[w01d02 - Javascript Control Flow part 2]()
+[w01d02 - Javascript Control Flow part 2](https://youtu.be/1Zc-mFnrGmM)
 
 
 # Unit 2
