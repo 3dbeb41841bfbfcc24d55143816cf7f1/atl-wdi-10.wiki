@@ -1,8 +1,8 @@
 # Unit 1
 
-[Git + GitHub Intro]()
+[w01d02 - Git + GitHub Intro](https://youtu.be/bEEiFMVUS3w)
 
-[Intro to Javascript + Control Flow]()
+[w01d02 - Intro to Javascript + Control Flow]()
 
 
 # Unit 2
