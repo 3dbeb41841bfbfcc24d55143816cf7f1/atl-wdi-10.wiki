@@ -15,7 +15,7 @@ _Many of the following are available via pdf_
 - **Secrets of the Javascript Ninja** by John Resig and Bear Bibeault
 - **Eloquent Javascript** (http://eloquentjavascript.net/) by Marijn Haverbeke
 - **You Don't Know JS** (https://github.com/getify/You-Dont-Know-JS) 6 books for free online!
-
+- **DOM Enlightenment** (http://domenlightenment.com/)
 #### Ruby
 - **Programming Ruby: The Pragmatic Programmer's Guide** (aka 'the pick-axe book') by Dave Thomas, with Chad Fowler and Andy Hunt
 - **Practical Object Oriented Design in Ruby** (aka _POODR_) by Sandi Metz
