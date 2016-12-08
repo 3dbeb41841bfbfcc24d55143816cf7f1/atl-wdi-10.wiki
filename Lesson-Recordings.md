@@ -14,6 +14,8 @@
 
 [w01d03 - Looping over Arrays Intro to Objects](https://youtu.be/Ddn4emm4n8k)
 
+[w01d04 - Javascript Functions and Scope](https://youtu.be/WPs4Xp12CLE)
+
 # Unit 2
 
 
