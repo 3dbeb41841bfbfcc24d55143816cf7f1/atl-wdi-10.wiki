@@ -16,9 +16,9 @@
 
 [w01d04 - Javascript Functions part 1](https://youtu.be/WPs4Xp12CLE)
 
-[w01d04 - Javascript Functions part 2](https://youtu.be/WPs4Xp12CLE)
+[w01d04 - Javascript Functions part 2](https://youtu.be/tt5E6XZP8Gs)
 
-[w01d04 - Javascript Scope part 1](https://youtu.be/WPs4Xp12CLE)
+[w01d04 - Javascript Scope](https://youtu.be/HuHGUFCDyBU)
 
 # Unit 2
 
