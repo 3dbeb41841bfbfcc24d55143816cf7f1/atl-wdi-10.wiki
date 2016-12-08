@@ -12,7 +12,7 @@
 
 [w01d03 - Looping over Arrays Intro to Objects](https://youtu.be/Ddn4emm4n8k)
 
-[w01d03 - Git +Github Review and Intro to Arrays](https://youtu.be/7Jqcm9yR0bk)
+[w01d03 - Git +Github Review and Intro to Arrays](https://www.youtube.com/watch?v=hsLCx_rX5IU&edit=vd)
 
 # Unit 2
 
