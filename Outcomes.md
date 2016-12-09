@@ -1,1 +1,1 @@
-## Intro
+## Session 1: [Intro to Outcomes](https://youtu.be/b-nAIg2Zt84)
