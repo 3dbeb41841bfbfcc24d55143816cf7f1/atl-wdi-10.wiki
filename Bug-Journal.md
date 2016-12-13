@@ -21,3 +21,6 @@ _Example:_
 Initially, I thought it was because I had defined the variable `a` incorrectly. But After looking at it more closely, I realized that I wasn't calling my `fun` function on the variable `a` but on a variable hi. I was confusing the variable `a` with the `"hi"` string datatype that I saved to the variable
 
 ---
+
+
+You can see all the bug journal entries here: https://github.com/ga-students/wdi-remote-matey/labels/bug
