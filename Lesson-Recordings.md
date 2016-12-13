@@ -20,6 +20,10 @@
 
 [w01d04 - Javascript Scope](https://youtu.be/HuHGUFCDyBU)
 
+[w02d01 - HTML + CSS Intro](https://youtu.be/1GP3VMe35wo)
+
+[w02d01 - Dev Tools + DOM](https://youtu.be/G86uggeWp2Q)
+
 # Unit 2
 
 
