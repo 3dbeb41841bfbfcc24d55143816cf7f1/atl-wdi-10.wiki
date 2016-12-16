@@ -36,6 +36,7 @@
 
 [w02d04 - Intermediate jQuery](https://www.youtube.com/watch?v=2cLrpgdk1yQ&t=15s&index=8&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv)
 
+[Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
 
 # Unit 2
 
