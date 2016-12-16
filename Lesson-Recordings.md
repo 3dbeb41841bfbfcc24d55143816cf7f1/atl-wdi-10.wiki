@@ -30,6 +30,8 @@
 
 [w02d02 - Event Bubbling](https://www.youtube.com/watch?v=U7rPTkirMg0&t=32s&index=9&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv)
 
+[w02d03 - Memory Game Vanilla Javascript](https://youtu.be/AGgI57TZYBc)
+
 [w02d04 - Intro to jQuery](https://www.youtube.com/watch?v=W7NBnC8eGCc&index=10&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv)
 
 [w02d04 - Intermediate jQuery](https://www.youtube.com/watch?v=2cLrpgdk1yQ&t=15s&index=8&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv)
