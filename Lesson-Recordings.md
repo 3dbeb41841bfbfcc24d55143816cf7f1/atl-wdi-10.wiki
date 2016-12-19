@@ -36,7 +36,13 @@
 
 [w02d04 - Intermediate jQuery](https://www.youtube.com/watch?v=2cLrpgdk1yQ&t=15s&index=8&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv)
 
+### Videos for Winter Break
+
 [Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
+
+[Creating a new repo for your project](https://youtu.be/mK6hFXU-ljM)
+
+[Project Planning, User stories, and Github issues](https://youtu.be/kGn6IqL6Yt4)
 
 # Unit 2
 
