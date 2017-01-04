@@ -44,6 +44,8 @@
 
 [Project Planning, User stories, and Github issues](https://youtu.be/kGn6IqL6Yt4)
 
+[w05d03 - Advanced and Pseudo Selectors](https://youtu.be/0e3-QwxkyWA)
+
 # Unit 2
 
 
