@@ -36,6 +36,8 @@
 
 [w02d04 - Intermediate jQuery](https://www.youtube.com/watch?v=2cLrpgdk1yQ&t=15s&index=8&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv)
 
+[w05d03 - Advanced and Pseudo Selectors](https://youtu.be/0e3-QwxkyWA)
+
 ### Videos for Winter Break
 
 [Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
@@ -44,7 +46,7 @@
 
 [Project Planning, User stories, and Github issues](https://youtu.be/kGn6IqL6Yt4)
 
-[w05d03 - Advanced and Pseudo Selectors](https://youtu.be/0e3-QwxkyWA)
+
 
 # Unit 2
 
