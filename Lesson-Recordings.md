@@ -42,6 +42,8 @@
 
 [w05d04 - CSS Flexbox](https://youtu.be/vV1KrmXGzUk) 
 
+[w05d05 - Portfolio Project Intro + JS Review](https://youtu.be/7YqKJv0k8vM)
+
 ### Videos for Winter Break
 
 [Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
