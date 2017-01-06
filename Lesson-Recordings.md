@@ -40,6 +40,8 @@
 
 [w05d04 - CSS Transitions + Animations & jQuery Animations](https://youtu.be/wdN856AtAcE) 
 
+[w05d04 - CSS Flexbox](https://youtu.be/vV1KrmXGzUk) 
+
 ### Videos for Winter Break
 
 [Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
