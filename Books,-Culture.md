@@ -18,3 +18,5 @@
 >This issue comprises a single story devoted to ­demystifying code and the culture of the people who make it. There’s some technical language along with a few pretty basic mathematical concepts. There are also lots of solid jokes and lasting insights. It may take a few hours to read, but that’s a small price to pay for adding decades to your career.
 
 >Josh Tyrangiel
+
+- Rise of the Machines: a cybernetic history by Thomas Rid (https://www.amazon.com/Rise-Machines-Cybernetic-Thomas-Rid/dp/0393286002)
