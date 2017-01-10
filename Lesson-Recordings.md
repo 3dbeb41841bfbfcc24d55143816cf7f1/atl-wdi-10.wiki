@@ -36,11 +36,15 @@
 
 [w02d04 - Intermediate jQuery](https://www.youtube.com/watch?v=2cLrpgdk1yQ&t=15s&index=8&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv)
 
+[w05d02 - Floats and Calc](https://youtu.be/eKiBdCMSbQ0)
+
 [w05d03 - Advanced and Pseudo Selectors](https://youtu.be/0e3-QwxkyWA)
 
 [w05d04 - CSS Transitions + Animations & jQuery Animations](https://youtu.be/wdN856AtAcE) 
 
 [w05d04 - CSS Flexbox](https://youtu.be/vV1KrmXGzUk) 
+
+[w05d05 -- Responsive Design](https://youtu.be/Y8ILzIpdnbY)
 
 [w05d05 - Portfolio Project Intro + JS Review](https://youtu.be/7YqKJv0k8vM)
 
@@ -56,6 +60,9 @@
 
 # Unit 2
 
+[w06d01 -- Branches and GitHub Pages](https://youtu.be/CrPHmH5RkQg)
+
+[w06d01 -- Intro to the Internet and Node](https://youtu.be/oaJu52-n1sA)
 
 # Unit 3
 
