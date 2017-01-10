@@ -48,6 +48,10 @@
 
 [w05d05 - Portfolio Project Intro + JS Review](https://youtu.be/7YqKJv0k8vM)
 
+[w06d02 - Intro to Express](https://youtu.be/G-AW6EyWzbM)
+
+[w06d02 - Express Views with Handlebars](https://youtu.be/G-AW6EyWzbM)
+
 ### Videos for Winter Break
 
 [Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
