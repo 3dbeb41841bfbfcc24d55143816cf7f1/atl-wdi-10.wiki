@@ -50,7 +50,7 @@
 
 [w06d02 - Intro to Express](https://youtu.be/G-AW6EyWzbM)
 
-[w06d02 - Express Views with Handlebars](https://youtu.be/G-AW6EyWzbM)
+[w06d02 - Express Views with Handlebars](https://youtu.be/L4SSHArXyt4)
 
 ### Videos for Winter Break
 
