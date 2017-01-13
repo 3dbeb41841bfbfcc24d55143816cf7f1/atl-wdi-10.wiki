@@ -52,6 +52,10 @@
 
 [w06d02 - Express Views with Handlebars](https://youtu.be/L4SSHArXyt4)
 
+[w06d04 - Express Create + Read Part 1](https://youtu.be/SLJ20oKrM7Q)
+
+[w06d04 - Express Create + Read Part 2]()
+
 ### Videos for Winter Break
 
 [Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
