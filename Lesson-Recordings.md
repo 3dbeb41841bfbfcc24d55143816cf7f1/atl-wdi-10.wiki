@@ -72,6 +72,8 @@
 
 [w06d01 -- Intro to the Internet and Node](https://youtu.be/oaJu52-n1sA)
 
+[w06d05 -- Pirates Homework Review: Read](https://youtu.be/JjT_30sD41c)
+
 # Unit 3
 
 
