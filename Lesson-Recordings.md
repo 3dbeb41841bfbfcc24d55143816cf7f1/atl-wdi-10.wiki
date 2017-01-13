@@ -54,7 +54,7 @@
 
 [w06d04 - Express Create + Read Part 1](https://youtu.be/SLJ20oKrM7Q)
 
-[w06d04 - Express Create + Read Part 2]()
+[w06d04 - Express Create + Read Part 2](https://youtu.be/h0_uRzutbiE)
 
 ### Videos for Winter Break
 
