@@ -56,6 +56,10 @@
 
 [w06d04 - Express Create + Read Part 2](https://youtu.be/h0_uRzutbiE)
 
+[w07d02 - JS Constructors and Prototypes](https://youtu.be/A_4GTz_xAoU)
+
+
+
 ### Videos for Winter Break
 
 [Winter Break Project Intro!](https://youtu.be/LzQcfb6P8_w)
