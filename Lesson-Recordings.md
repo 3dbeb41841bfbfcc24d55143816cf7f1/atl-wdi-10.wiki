@@ -58,6 +58,8 @@
 
 [w07d02 - JS Constructors and Prototypes](https://youtu.be/A_4GTz_xAoU)
 
+[w07d02 - JS Promises](https://youtu.be/Om0rpa2thLo)
+
 
 
 ### Videos for Winter Break
