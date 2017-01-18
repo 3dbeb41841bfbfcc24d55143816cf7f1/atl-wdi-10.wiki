@@ -48,19 +48,6 @@
 
 [w05d05 - Portfolio Project Intro + JS Review](https://youtu.be/7YqKJv0k8vM)
 
-[w06d02 - Intro to Express](https://youtu.be/G-AW6EyWzbM)
-
-[w06d02 - Express Views with Handlebars](https://youtu.be/L4SSHArXyt4)
-
-[w06d04 - Express Create + Read Part 1](https://youtu.be/SLJ20oKrM7Q)
-
-[w06d04 - Express Create + Read Part 2](https://youtu.be/h0_uRzutbiE)
-
-[w07d02 - JS Constructors and Prototypes](https://youtu.be/A_4GTz_xAoU)
-
-[w07d02 - JS Promises](https://youtu.be/Om0rpa2thLo)
-
-
 
 ### Videos for Winter Break
 
@@ -78,11 +65,23 @@
 
 [w06d01 -- Intro to the Internet and Node](https://youtu.be/oaJu52-n1sA)
 
+[w06d02 - Intro to Express](https://youtu.be/G-AW6EyWzbM)
+
+[w06d02 - Express Views with Handlebars](https://youtu.be/L4SSHArXyt4)
+
 [w06d03 -- Routing with Express Router](https://youtu.be/Ljm3D6AqBmw)
+
+[w06d04 - Express Create + Read Part 1](https://youtu.be/SLJ20oKrM7Q)
+
+[w06d04 - Express Create + Read Part 2](https://youtu.be/h0_uRzutbiE)
 
 [w06d05 -- Pirates Homework Review: Read](https://youtu.be/JjT_30sD41c)
 
 [w06d05 -- Update and Delete](https://youtu.be/HJAnTiBkC2c)
+
+[w07d02 - JS Constructors and Prototypes](https://youtu.be/A_4GTz_xAoU)
+
+[w07d02 - JS Promises](https://youtu.be/Om0rpa2thLo)
 
 # Unit 3
 
