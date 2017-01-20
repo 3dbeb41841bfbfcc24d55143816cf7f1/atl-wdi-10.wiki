@@ -83,6 +83,8 @@
 
 [w07d02 - JS Promises](https://youtu.be/Om0rpa2thLo)
 
+[w07d04 - Intro to Mongoose + Express](https://youtu.be/Vh7U4kBgXu0)
+
 # Unit 3
 
 
