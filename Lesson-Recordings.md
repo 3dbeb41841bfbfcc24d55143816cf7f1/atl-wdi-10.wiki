@@ -85,6 +85,8 @@
 
 [w07d04 - Intro to Mongoose + Express](https://youtu.be/Vh7U4kBgXu0)
 
+[w08d01 - Auth Morning](https://youtu.be/YYHXMVWiapc)
+
 # Unit 3
 
 
