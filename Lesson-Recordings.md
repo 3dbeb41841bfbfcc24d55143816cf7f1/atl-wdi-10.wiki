@@ -90,6 +90,8 @@
 [w08d01 - Auth Afternoon Part I](https://youtu.be/kbo66U3vCKY)
 
 [w08d01 - Auth Afternoon Part II](https://youtu.be/jDKCtv3cLX4)
+
+[w08d02 - Auth Homework Review](https://youtu.be/bD4RA67WX4k)
 # Unit 3
 
 
