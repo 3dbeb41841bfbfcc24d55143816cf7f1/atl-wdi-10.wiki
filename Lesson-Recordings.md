@@ -87,6 +87,9 @@
 
 [w08d01 - Auth Morning](https://youtu.be/YYHXMVWiapc)
 
+[w08d01 - Auth Afternoon Part I]()
+
+[w08d01 - Auth Afternoon Part II](https://youtu.be/jDKCtv3cLX4)
 # Unit 3
 
 
