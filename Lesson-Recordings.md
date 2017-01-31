@@ -92,7 +92,11 @@
 [w08d01 - Auth Afternoon Part II](https://youtu.be/jDKCtv3cLX4)
 
 [w08d02 - Auth Homework Review](https://youtu.be/bD4RA67WX4k)
+
 # Unit 3
 
+[w09d01 Ajax and Client Side Rendering: Part I](https://youtu.be/JMI9LbeSnug)
+
+[w09d01 Ajax and Client Side Rendering: Part II](https://youtu.be/3hpsL2Zu2p8)
 
 # Unit 4
