@@ -103,7 +103,7 @@
 
 [w09d03 - Angular Directives and Filters - part 1](https://youtu.be/IN2daR_90f0)
 
-[w09d04 - Angular Directives and Filters - part 2]()
+[w09d04 - Angular Directives and Filters - part 2](https://youtu.be/4LMxit_Iur8)
 
 [w09d04 - Angular $http]()
 
