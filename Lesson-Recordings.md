@@ -105,6 +105,6 @@
 
 [w09d04 - Angular Directives and Filters - part 2](https://youtu.be/4LMxit_Iur8)
 
-[w09d04 - Angular $http]()
+[w09d04 - Angular $http](https://youtu.be/85XOJxtsnMQ)
 
 # Unit 4
