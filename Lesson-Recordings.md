@@ -99,4 +99,12 @@
 
 [w09d01 Ajax and Client Side Rendering: Part II](https://youtu.be/3hpsL2Zu2p8)
 
+[w09d03 - Intro to Angular](https://youtu.be/NK7kvmB6DEk)
+
+[w09d03 - Angular Directives and Filters - part 1]()
+
+[w09d04 - Angular Directives and Filters - part 2]()
+
+[w09d04 - Angular $http]()
+
 # Unit 4
