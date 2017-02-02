@@ -101,7 +101,7 @@
 
 [w09d03 - Intro to Angular](https://youtu.be/NK7kvmB6DEk)
 
-[w09d03 - Angular Directives and Filters - part 1]()
+[w09d03 - Angular Directives and Filters - part 1](https://youtu.be/IN2daR_90f0)
 
 [w09d04 - Angular Directives and Filters - part 2]()
 
