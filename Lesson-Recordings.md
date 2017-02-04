@@ -107,4 +107,7 @@
 
 [w09d04 - Angular $http](https://youtu.be/85XOJxtsnMQ)
 
+[W09D05 - Angular ui-router](https://youtu.be/XxTjcH6wfuY)
+
+[W09D05 - Giphy Rebuild with Angular and ui-router](https://youtu.be/xCiQH0BHgnU)
 # Unit 4
