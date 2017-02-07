@@ -111,5 +111,6 @@
 
 [W09D05 - Giphy Rebuild with Angular and ui-router](https://youtu.be/xCiQH0BHgnU)
 
-[w10d01] - Angular Services(https://youtu.be/I--gqXUHHeI)
+[w10d01 - Angular Services](https://youtu.be/I--gqXUHHeI)
+
 # Unit 4
