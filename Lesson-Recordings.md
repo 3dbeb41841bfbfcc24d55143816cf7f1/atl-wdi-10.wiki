@@ -107,10 +107,14 @@
 
 [w09d04 - Angular $http](https://youtu.be/85XOJxtsnMQ)
 
-[W09D05 - Angular ui-router](https://youtu.be/XxTjcH6wfuY)
+[w09d05 - Angular ui-router](https://youtu.be/XxTjcH6wfuY)
 
-[W09D05 - Giphy Rebuild with Angular and ui-router](https://youtu.be/xCiQH0BHgnU)
+[w09d05 - Giphy Rebuild with Angular and ui-router](https://youtu.be/xCiQH0BHgnU)
 
 [w10d01 - Angular Services](https://youtu.be/I--gqXUHHeI)
+
+[w10d02 - Authentication in Angular with PubSub Part I](https://youtu.be/hBNaD9TgYTE)
+
+[w10d02 -Authentication in Angular with PubSub Part II](https://youtu.be/M96kysBFaxk)
 
 # Unit 4
