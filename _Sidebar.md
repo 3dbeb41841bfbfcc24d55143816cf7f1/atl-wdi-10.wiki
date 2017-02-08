@@ -3,7 +3,6 @@
 * [[Lesson Recordings]]
 * [[GA Youtube Content]]
 * [[Student Handbook ]]
-* [[How to ask for help (Submitting Bug Reports)]]
 * [[How to add a page to the wiki]]
 * [[Easy Project Polishing]]
 * [[Bug Journal]]
