@@ -3,12 +3,11 @@
 * [[Lesson Recordings]]
 * [[GA Youtube Content]]
 * [[Student Handbook ]]
-* [[How to Submit Homework]]
-* [[How to push and pull from GitHub]]
-* [[How to ask for help (Submiting Bug Reports)]]
+* [[How to ask for help (Submitting Bug Reports)]]
 * [[How to add a page to the wiki]]
 * [[Easy Project Polishing]]
 * [[Bug Journal]]
+* [[Git Cheatsheet]]
 
 **References**
 * [[Docs]]
