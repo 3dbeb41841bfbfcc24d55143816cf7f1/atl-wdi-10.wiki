@@ -117,4 +117,6 @@
 
 [w10d02 -Authentication in Angular with PubSub Part II](https://youtu.be/M96kysBFaxk)
 
+[W10d02 - Homework Review: Summer Bucket List](https://www.youtube.com/watch?v=BRIinAB8qeE&feature=youtu.be)
+
 # Unit 4
