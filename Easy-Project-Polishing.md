@@ -18,6 +18,8 @@ Provide white space around divs, input fields in forms, dynamically built lists,
 
 When adding white space, make sure it's consistent. For example, all header elements have 25px of white space surrounding them, and any non-header element has 10px. 
 
+Using *white space* is ALL about creating patterns in your app. For example: The space between your header and the content on your page might be the same number of pixels as the space between the side of the window and when the header starts. And you can mimic that spacing on all major dillineations in your app.
+
 
 ## Fonts
 
