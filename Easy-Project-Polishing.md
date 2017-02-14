@@ -20,6 +20,8 @@ When adding white space, make sure it's consistent. For example, all header elem
 
 Using *white space* is ALL about creating patterns in your app. For example: The space between your header and the content on your page might be the same number of pixels as the space between the side of the window and when the header starts. And you can mimic that spacing on all major dillineations in your app.
 
+- [webdesign.tutsplus.com](https://webdesign.tutsplus.com/articles/using-white-space-or-negative-space-in-your-designs--webdesign-3401)
+- [www.designyourway.net](http://www.designyourway.net/blog/design/getting-the-maximum-effect-in-web-design-with-white-space/)
 
 ## Fonts
 
