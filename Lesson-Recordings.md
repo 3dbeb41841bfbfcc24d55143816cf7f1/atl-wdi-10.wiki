@@ -123,7 +123,7 @@
 
 [w11d04 - Intro to SQL part 1](https://youtu.be/YedApVqNOa0)
 
-[w11d04 - Intro to SQL part 2]()
+[w11d04 - Intro to SQL part 2](https://youtu.be/ZXnXuMSr5jA)
 
 [w11d04 - Intro to SQL part 3]()
 
