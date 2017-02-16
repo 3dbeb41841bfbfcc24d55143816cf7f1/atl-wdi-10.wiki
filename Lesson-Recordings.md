@@ -120,3 +120,11 @@
 [W10d02 - Homework Review: Summer Bucket List](https://www.youtube.com/watch?v=BRIinAB8qeE&feature=youtu.be)
 
 # Unit 4
+
+[w11d04 - Intro to SQL part 1](https://youtu.be/YedApVqNOa0)
+
+[w11d04 - Intro to SQL part 2]()
+
+[w11d04 - Intro to SQL part 3]()
+
+[w11d04 - Intro to SQL part 4]()
