@@ -125,6 +125,6 @@
 
 [w11d04 - Intro to SQL part 2](https://youtu.be/ZXnXuMSr5jA)
 
-[w11d04 - Intro to SQL part 3]()
+[w11d04 - Intro to SQL part 3](https://youtu.be/3CDpfQvxsL0)
 
-[w11d04 - Intro to SQL part 4]()
+[w11d04 - Intro to SQL part 4](https://youtu.be/Oq58dlrS8Hs)
