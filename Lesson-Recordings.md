@@ -44,6 +44,7 @@
 
 [w05d04 - CSS Flexbox](https://youtu.be/vV1KrmXGzUk) 
 
+
 [w05d05 -- Responsive Design](https://youtu.be/Y8ILzIpdnbY)
 
 [w05d05 - Portfolio Project Intro + JS Review](https://youtu.be/7YqKJv0k8vM)
@@ -128,3 +129,7 @@
 [w11d04 - Intro to SQL part 3](https://youtu.be/3CDpfQvxsL0)
 
 [w11d04 - Intro to SQL part 4](https://youtu.be/Oq58dlrS8Hs)
+
+[w11d05 - SQL Joins](https://www.youtube.com/watch?v=LFDgfjoz68k&t=504s)
+
+[w11d05 - Ruby Installation](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
