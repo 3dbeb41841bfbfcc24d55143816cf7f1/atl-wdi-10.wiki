@@ -13,6 +13,7 @@
 - [NodeUp: A Node.js Podcast](http://nodeup.com/)
 - [JS Jabber](https://devchat.tv/js-jabber/)
 - [CodeWinds](https://codewinds.com/podcast.html)
+- [Adventures in Angular](https://devchat.tv/adv-in-angular/)
 
 #### Design
 ##### _Podcasts_
