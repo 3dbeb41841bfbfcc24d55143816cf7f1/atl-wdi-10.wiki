@@ -134,11 +134,9 @@
 
 [w11d05 - Ruby Installation](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
 
-[w12d04 - Taylor Swift Ruby Script](https://youtu.be/DIZqJtJ7TVk)
+[w12d04 - Intro to Rails API](https://youtu.be/DIZqJtJ7TVk)
 
-[w12d04 - Intro to Rails API](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
-
-[w12d04 - Intro to Active Record - part 1](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
+[w12d04 - Intro to Active Record - part 1](https://youtu.be/69gSM25sA1A)
 
 [w12d04 - Intro to Active Record - part 2](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
 
