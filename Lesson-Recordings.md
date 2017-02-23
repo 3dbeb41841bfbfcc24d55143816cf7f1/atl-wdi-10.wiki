@@ -133,3 +133,13 @@
 [w11d05 - SQL Joins](https://www.youtube.com/watch?v=LFDgfjoz68k&t=504s)
 
 [w11d05 - Ruby Installation](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
+
+[w12d04 - Taylor Swift Ruby Script](https://youtu.be/DIZqJtJ7TVk)
+
+[w12d04 - Intro to Rails API](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
+
+[w12d04 - Intro to Active Record - part 1](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
+
+[w12d04 - Intro to Active Record - part 2](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
+
+[w12d04 - Active Record One to Many](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
