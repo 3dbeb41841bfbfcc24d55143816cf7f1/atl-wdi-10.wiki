@@ -140,4 +140,8 @@
 
 [w12d04 - Intro to Active Record - part 2](https://youtu.be/3UZ-ge5OqSI)
 
-[w12d04 - Active Record One to Many Relationship](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
+[w12d04 - Active Record One to Many Relationship](https://youtu.be/R6gIJHRod7Y)
+
+[w12d05 - Rails API Routes + Controllers](https://youtu.be/R6gIJHRod7Y)
+
+[w12d05 - Angular with Rails API](https://youtu.be/R6gIJHRod7Y)
