@@ -142,6 +142,8 @@
 
 [w12d04 - Active Record One to Many Relationship](https://youtu.be/R6gIJHRod7Y)
 
-[w12d05 - Rails API Routes + Controllers](https://youtu.be/6o6WLdnvPzQ)
+[w12d05 - Rails API Routes + Controllers - part 1](https://youtu.be/6o6WLdnvPzQ)
 
-[w12d05 - Angular with Rails API](https://youtu.be/R6gIJHRod7Y)
+[w12d05 - Rails API Routes + Controllers - part 2](https://youtu.be/XcmMsC4WEHk)
+
+[w12d05 - Angular with Rails API]()
