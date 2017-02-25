@@ -146,4 +146,6 @@
 
 [w12d05 - Rails API Routes + Controllers - part 2](https://youtu.be/XcmMsC4WEHk)
 
-[w12d05 - Angular with Rails API]()
+[w12d05 - Angular with Rails API - part 1](https://youtu.be/mwpOW4sG8DU)
+
+[w12d05 - Angular with Rails API - part 2](https://youtu.be/AQW0xQB8DK0)
