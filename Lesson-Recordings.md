@@ -149,3 +149,7 @@
 [w12d05 - Angular with Rails API - part 1](https://youtu.be/mwpOW4sG8DU)
 
 [w12d05 - Angular with Rails API - part 2](https://youtu.be/XcmMsC4WEHk)
+
+[w13d01 - Active Record Advanced Associations - part 1](https://youtu.be/ATC7DNzifDo)
+
+[w13d01 - Active Record Advanced Associations - part 2]()
