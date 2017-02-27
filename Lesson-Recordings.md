@@ -152,4 +152,4 @@
 
 [w13d01 - Active Record Advanced Associations - part 1](https://youtu.be/ATC7DNzifDo)
 
-[w13d01 - Active Record Advanced Associations - part 2]()
+[w13d01 - Active Record Advanced Associations - part 2](https://youtu.be/fx29G_fk--0)
