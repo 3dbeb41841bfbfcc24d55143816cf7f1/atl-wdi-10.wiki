@@ -17,6 +17,12 @@ _Many of the following are available via pdf_
 - **You Don't Know JS** (https://github.com/getify/You-Dont-Know-JS) 6 books for free online!
 - **DOM Enlightenment** (http://domenlightenment.com/)
 
+### Angular Testing
+
+- https://www.gitbook.com/book/blh0021/protractor-learn-testing-angular/details
+- https://www.amazon.com/AngularJS-Testing-Cookbook-Simon-Bailey/dp/1783983744
+- https://www.manning.com/books/testing-angular-applications
+
 #### Ruby
 - **Programming Ruby: The Pragmatic Programmer's Guide** (aka 'the pick-axe book') by Dave Thomas, with Chad Fowler and Andy Hunt
 - **Practical Object Oriented Design in Ruby** (aka _POODR_) by Sandi Metz
