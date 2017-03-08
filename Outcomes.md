@@ -3,4 +3,4 @@
 ## Session 3: [Personal Brand](https://youtu.be/11QtSql-atg)
 ## Session 4: [Resume & LinkedIN](https://www.youtube.com/watch?v=yqyvRsiJtPg&feature=youtu.be)
 ## Session 5: [Cover Letter](https://www.youtube.com/watch?v=LjIJ558i8LY&feature=youtu.be)
-
+## Session 6: [Interviews] (https://youtu.be/NT9g3inuInA)
