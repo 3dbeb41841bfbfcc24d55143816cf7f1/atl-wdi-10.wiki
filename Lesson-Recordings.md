@@ -44,6 +44,7 @@
 
 [w05d04 - CSS Flexbox](https://youtu.be/vV1KrmXGzUk) 
 
+
 [w05d05 -- Responsive Design](https://youtu.be/Y8ILzIpdnbY)
 
 [w05d05 - Portfolio Project Intro + JS Review](https://youtu.be/7YqKJv0k8vM)
@@ -128,3 +129,27 @@
 [w11d04 - Intro to SQL part 3](https://youtu.be/3CDpfQvxsL0)
 
 [w11d04 - Intro to SQL part 4](https://youtu.be/Oq58dlrS8Hs)
+
+[w11d05 - SQL Joins](https://www.youtube.com/watch?v=LFDgfjoz68k&t=504s)
+
+[w11d05 - Ruby Installation](https://www.youtube.com/watch?v=6GW83wAXWRM&list=PLajjpkrgs2JfftTPhiGDTlbVBlsxj4WYv&index=28)
+
+[w12d04 - Intro to Rails API](https://youtu.be/DIZqJtJ7TVk)
+
+[w12d04 - Intro to Active Record - part 1](https://youtu.be/69gSM25sA1A)
+
+[w12d04 - Intro to Active Record - part 2](https://youtu.be/3UZ-ge5OqSI)
+
+[w12d04 - Active Record One to Many Relationship](https://youtu.be/R6gIJHRod7Y)
+
+[w12d05 - Rails API Routes + Controllers - part 1](https://youtu.be/6o6WLdnvPzQ)
+
+[w12d05 - Rails API Routes + Controllers - part 2](https://youtu.be/XcmMsC4WEHk)
+
+[w12d05 - Angular with Rails API - part 1](https://youtu.be/mwpOW4sG8DU)
+
+[w12d05 - Angular with Rails API - part 2](https://youtu.be/XcmMsC4WEHk)
+
+[w13d01 - Active Record Advanced Associations - part 1](https://youtu.be/ATC7DNzifDo)
+
+[w13d01 - Active Record Advanced Associations - part 2](https://youtu.be/fx29G_fk--0)

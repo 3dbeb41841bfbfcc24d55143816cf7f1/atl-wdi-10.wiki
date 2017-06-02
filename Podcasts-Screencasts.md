@@ -2,6 +2,7 @@
 ##### _Podcasts_
 - [Ruby Rogue](https://devchat.tv/ruby-rogues/)
 - [Ruby Book Club](http://rubybookclub.com/)
+- [Ruby Facets](http://rubyfacets.com/)
 
 ##### _Screen Casts_
 - [Rails Casts](http://railscasts.com)
@@ -13,6 +14,7 @@
 - [NodeUp: A Node.js Podcast](http://nodeup.com/)
 - [JS Jabber](https://devchat.tv/js-jabber/)
 - [CodeWinds](https://codewinds.com/podcast.html)
+- [Adventures in Angular](https://devchat.tv/adv-in-angular/)
 
 #### Design
 ##### _Podcasts_
