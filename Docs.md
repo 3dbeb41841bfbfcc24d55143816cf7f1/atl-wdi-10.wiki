@@ -3,7 +3,8 @@
 - Vanilla JS: http://vanilla-js.com/
 - Jquery: https://api.jquery.com/
 - EJS: http://ejs.co
-- Angular: https://facebook.github.io/react/
+- Angular: https://angularjs.org/
+- React: https://facebook.github.io/react/
 - ExpressJS: http://expressjs.com
 - Node.JS: https://nodejs.org/api
 - Understanding JavaScript Prototypes https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
